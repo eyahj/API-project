@@ -1,0 +1,19 @@
+{
+  "id": "ap3",
+  "code": "AP3",
+  "name": "Demande de prise en charge d'appareillage médical",
+  "category": "prior_approval",
+  "icon": "🦿",
+  "when_to_use": "Document pour Demande de prise en charge d'appareillage médical",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/ap3_appareillage.pdf"
+  }
+}

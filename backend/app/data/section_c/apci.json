@@ -1,0 +1,303 @@
+{
+  "category": {
+    "id": "apci",
+    "name": "APCI - Affections de Longue Durée",
+    "name_ar": "الأمراض طويلة الأمد (APCI)",
+    "icon": "⚕️",
+    "description": "Liste officielle des 24 maladies chroniques couvertes à 100% par CNAM",
+    "source": "CNAM Tunisie - Liste officielle APCI",
+    "last_updated": "2025-12-29",
+    "total_services": 24,
+    "legal_reference": "Arrêté CNAM - Liste des affections prises en charge intégralement"
+  },
+  "services": [
+    {
+      "id": "apci_diabete",
+      "code": "APCI_001",
+      "name": "Diabète insulinodépendant ou non insulinodépendant ne pouvant être équilibré par le seul régime",
+      "name_ar": "السكري السالب أو غير السالب للأنسولين",
+      "category": "Maladies endocriniennes",
+      "icon": "💉",
+      "simple_explanation": "Diabète nécessitant traitement médicamenteux continu (insuline ou antidiabétiques oraux).",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": {
+        "consultations": { "covered": true, "rate": 100, "note": "Endocrinologue, diabétologue" },
+        "medications": { "covered": true, "rate": 100, "examples": ["Insuline", "Metformine"], "note": "Prix de référence" },
+        "analyses": { "covered": true, "rate": 100, "examples": ["HbA1c", "Glycémie"] },
+        "devices": { "covered": true, "rate": 100, "examples": ["Lecteur glycémie", "Bandelettes"] },
+        "hospitalization": { "covered": true, "rate": 100 },
+        "procedures": { "covered": true, "rate": 100 }
+      }
+    },
+    {
+      "id": "apci_dysthyroidies",
+      "code": "APCI_002",
+      "name": "Dysthyroïdies",
+      "name_ar": "اضطرابات الغدة الدرقية",
+      "category": "Maladies endocriniennes",
+      "icon": "🦋",
+      "simple_explanation": "Hyperthyroïdie ou hypothyroïdie nécessitant traitement continu.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": {
+        "consultations": { "covered": true, "rate": 100 },
+        "medications": { "covered": true, "rate": 100, "examples": ["Lévothyroxine", "Propylthiouracile"] },
+        "analyses": { "covered": true, "rate": 100, "examples": ["TSH", "T3", "T4"] },
+        "hospitalization": { "covered": true, "rate": 100 },
+        "procedures": { "covered": true, "rate": 100 }
+      }
+    },
+    {
+      "id": "apci_hypophysaires",
+      "code": "APCI_003",
+      "name": "Affections hypophysaires",
+      "name_ar": "أمراض الغدة النخامية",
+      "category": "Maladies endocriniennes",
+      "icon": "🧠",
+      "simple_explanation": "Tumeurs ou insuffisance hypophysaire nécessitant traitement hormonal.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": {
+        "consultations": { "covered": true, "rate": 100 },
+        "medications": { "covered": true, "rate": 100, "examples": ["Hormone de croissance", "Cortisol"] },
+        "hospitalization": { "covered": true, "rate": 100 },
+        "procedures": { "covered": true, "rate": 100 }
+      }
+    },
+    {
+      "id": "apci_surrenaliennes",
+      "code": "APCI_004",
+      "name": "Affections surrénaliennes",
+      "name_ar": "أمراض الغدة الكظرية",
+      "category": "Maladies endocriniennes",
+      "icon": "🦴",
+      "simple_explanation": "Insuffisance ou hyperfonctionnement des surrénales nécessitant traitement hormonal.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": {
+        "consultations": { "covered": true, "rate": 100 },
+        "medications": { "covered": true, "rate": 100, "examples": ["Hydrocortisone", "Fludrocortisone"] },
+        "hospitalization": { "covered": true, "rate": 100 },
+        "procedures": { "covered": true, "rate": 100 }
+      }
+    },
+    {
+      "id": "apci_hta_severe",
+      "code": "APCI_005",
+      "name": "HTA sévère",
+      "name_ar": "ارتفاع ضغط الدم الشديد",
+      "category": "Maladies cardiovasculaires",
+      "icon": "🩸",
+      "simple_explanation": "Hypertension artérielle résistante aux traitements standards.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_cardiopathies",
+      "code": "APCI_006",
+      "name": "Cardiopathies congénitales et valvulopathies",
+      "name_ar": "أمراض القلب الخلقية وأمراض الصمامات",
+      "category": "Maladies cardiovasculaires",
+      "icon": "❤️",
+      "simple_explanation": "Malformations cardiaques congénitales ou lésions valvulaires graves nécessitant suivi et chirurgie.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 }, "procedures": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_insuffisance_cardiaque",
+      "code": "APCI_007",
+      "name": "Insuffisance cardiaque et troubles du rythme",
+      "name_ar": "فشل القلب وعدم انتظام ضربات القلب",
+      "category": "Maladies cardiovasculaires",
+      "icon": "💓",
+      "simple_explanation": "Insuffisance cardiaque chronique ou arythmies nécessitant traitement continu.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 }, "procedures": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_coronariennes",
+      "code": "APCI_008",
+      "name": "Affections coronariennes et leurs complications",
+      "name_ar": "أمراض الشرايين التاجية ومضاعفاتها",
+      "category": "Maladies cardiovasculaires",
+      "icon": "🫀",
+      "simple_explanation": "Coronaropathie chronique, post-infarctus ou angor stable nécessitant suivi régulier.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 }, "procedures": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_phlebites",
+      "code": "APCI_009",
+      "name": "Phlébites",
+      "name_ar": "التهاب الوريد الداخلي",
+      "category": "Maladies vasculaires",
+      "icon": "🩸",
+      "simple_explanation": "Thromboses veineuses récidivantes ou phlébite chronique.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 }, "procedures": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_tuberculose",
+      "code": "APCI_010",
+      "name": "Tuberculose active",
+      "name_ar": "السل النشط",
+      "category": "Maladies infectieuses",
+      "icon": "🫁",
+      "simple_explanation": "Tuberculose pulmonaire ou extrapulmonaire en traitement.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_insuffisance_respiratoire",
+      "code": "APCI_011",
+      "name": "Insuffisance respiratoire chronique",
+      "name_ar": "فشل الجهاز التنفسي المزمن",
+      "category": "Maladies respiratoires",
+      "icon": "🌬️",
+      "simple_explanation": "Respiration insuffisante nécessitant oxygénothérapie ou assistance respiratoire.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "devices": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_sclerose",
+      "code": "APCI_012",
+      "name": "Sclérose en plaques",
+      "name_ar": "التصلب المتعدد",
+      "category": "Maladies neurologiques",
+      "icon": "🧠",
+      "simple_explanation": "Maladie neurologique inflammatoire nécessitant traitement et suivi régulier.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_epilepsie",
+      "code": "APCI_013",
+      "name": "Epilepsie",
+      "name_ar": "الصرع",
+      "category": "Maladies neurologiques",
+      "icon": "⚡",
+      "simple_explanation": "Crises répétées nécessitant traitement antiépileptique continu.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_parkinson",
+      "code": "APCI_014",
+      "name": "Maladie de Parkinson",
+      "name_ar": "مرض باركنسون",
+      "category": "Maladies neurologiques",
+      "icon": "🤖",
+      "simple_explanation": "Maladie neurodégénérative nécessitant suivi neurologique et traitement.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_psychoses",
+      "code": "APCI_015",
+      "name": "Psychoses et névroses",
+      "name_ar": "الذهان والعصاب النفسي",
+      "category": "Maladies psychiatriques",
+      "icon": "🧠",
+      "simple_explanation": "Troubles mentaux nécessitant suivi psychiatrique et traitement continu.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_insuffisance_renale",
+      "code": "APCI_016",
+      "name": "Insuffisance rénale chronique",
+      "name_ar": "الفشل الكلوي المزمن",
+      "category": "Maladies rénales",
+      "icon": "💧",
+      "simple_explanation": "Fonction rénale insuffisante nécessitant dialyse ou suivi néphrologique.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "procedures": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_rhumatismes",
+      "code": "APCI_017",
+      "name": "Rhumatismes inflammatoires chroniques",
+      "name_ar": "الروماتيزم الالتهابي المزمن",
+      "category": "Maladies rhumatologiques",
+      "icon": "🦴",
+      "simple_explanation": "Arthrite ou autres maladies articulaires inflammatoires nécessitant suivi et traitement.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_auto_immunes",
+      "code": "APCI_018",
+      "name": "Maladies auto-immunes",
+      "name_ar": "أمراض المناعة الذاتية",
+      "category": "Maladies immunitaires",
+      "icon": "🛡️",
+      "simple_explanation": "Réaction du système immunitaire contre le corps nécessitant traitement et suivi.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_tumeurs",
+      "code": "APCI_019",
+      "name": "Tumeurs et hémopathies malignes",
+      "name_ar": "الأورام والأمراض الدموية الخبيثة",
+      "category": "Oncologie",
+      "icon": "🎗️",
+      "simple_explanation": "Cancers nécessitant traitement et suivi oncologique complet.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 }, "procedures": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_mici",
+      "code": "APCI_020",
+      "name": "Maladies inflammatoires chroniques de l'intestin",
+      "name_ar": "الأمراض الالتهابية المزمنة للأمعاء",
+      "category": "Maladies digestives",
+      "icon": "🫀",
+      "simple_explanation": "Maladies comme Crohn ou rectocolite hémorragique nécessitant traitement médical et suivi.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_hepatites",
+      "code": "APCI_021",
+      "name": "Hépatites chroniques actives",
+      "name_ar": "التهاب الكبد المزمن النشط",
+      "category": "Maladies hépatiques",
+      "icon": "🫕",
+      "simple_explanation": "Hépatite virale nécessitant traitement antiviral et suivi régulier.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_cirrhoses",
+      "code": "APCI_022",
+      "name": "Cirrhoses et insuffisance hépatique",
+      "name_ar": "تليف الكبد وفشل الكبد",
+      "category": "Maladies hépatiques",
+      "icon": "🫕",
+      "simple_explanation": "Cirrhose ou insuffisance hépatique nécessitant suivi et traitements spécifiques.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "procedures": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_glaucome",
+      "code": "APCI_023",
+      "name": "Glaucome",
+      "name_ar": "المياه الزرقاء",
+      "category": "Maladies oculaires",
+      "icon": "👁️",
+      "simple_explanation": "Augmentation de la pression intraoculaire nécessitant suivi ophtalmologique et traitement.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 }, "procedures": { "covered": true, "rate": 100 } }
+    },
+    {
+      "id": "apci_mucoviscidose",
+      "code": "APCI_024",
+      "name": "Mucoviscidose",
+      "name_ar": "التليف الكيسي",
+      "category": "Maladies respiratoires",
+      "icon": "🌬️",
+      "simple_explanation": "Maladie génétique affectant les poumons et le système digestif nécessitant traitement continu.",
+      "coverage": { "status": "apci", "status_label": "⚕️ APCI - Couverture complète 100%", "coverage_rate": 100 },
+      "what_is_covered": { "consultations": { "covered": true, "rate": 100 }, "medications": { "covered": true, "rate": 100 }, "hospitalization": { "covered": true, "rate": 100 }, "procedures": { "covered": true, "rate": 100 } }
+    }
+  ]
+}
+

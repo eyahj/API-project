@@ -1,0 +1,19 @@
+{
+  "id": "exoneration_prostate",
+  "code": "APCI-02",
+  "name": "Demande d’exonération du plafond des médicaments de l’hypertrophie bénigne de la prostate",
+  "category": "apci",
+  "icon": "💊",
+  "when_to_use": "Document pour Demande d’exonération du plafond des médicaments de l’hypertrophie bénigne de la prostate",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/exoneration_prostate.pdf"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "indemnite",
+  "code": "IND-01",
+  "name": "Demande d'indemnité",
+  "category": "benefits",
+  "icon": "💵",
+  "when_to_use": "Document pour Demande d'indemnité",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/indemnite.pdf"
+  }
+}

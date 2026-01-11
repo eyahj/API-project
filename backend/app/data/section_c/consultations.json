@@ -1,0 +1,145 @@
+{
+  "category": {
+    "id": "consultations",
+    "name": "Consultations médicales",
+    "name_ar": "استشارات طبية",
+    "icon": "🩺",
+    "description": "Consultations chez prestataires conventionnés (tarifs officiels CNAM/STML)",
+    "source": "CNAM.nat.tn - TARIFS-v1.pdf + Arrêté 13/04/2007",
+    "last_updated": "2026-01-05",
+    "total_services": 8,
+    "legal_reference": "Décret n°1367/2007"
+  },
+
+  "services": [
+    {
+      "id": "consultation_generaliste_cabinet",
+      "code": "CONS_GEN_CAB",
+      "name": "Médecin généraliste (cabinet)",
+      "name_ar": "طبيب عام (عيادة)",
+      "tarif_conventionnel": 45,
+      "filiere_access": {
+        "public": "Direct",
+        "private_remb": "Médecin traitant 1ère intention"
+      },
+      "reimbursement": {
+        "public": {"ticket": "1-2 DT", "cnam_covers": "100% - ticket"},
+        "private_remb": {"rate": "70%", "cnam_pays": 31.5, "user_pays": 13.5}
+      }
+    },
+
+    {
+      "id": "consultation_dentiste_cabinet",
+      "code": "CONS_DEN_CAB",
+      "name": "Médecin dentiste (cabinet)",
+      "name_ar": "طبيب أسنان (عيادة)",
+      "tarif_conventionnel": 30,
+      "filiere_access": {
+        "public": "Direct (exonéré médecin famille)",
+        "private_remb": "Accès direct +150 DT plafond dentaire"
+      },
+      "reimbursement": {
+        "public": {"ticket": "1-2 DT", "cnam_covers": "100% - ticket"},
+        "private_remb": {"rate": "50%", "cnam_pays": 15, "user_pays": 15}
+      }
+    },
+
+    {
+      "id": "consultation_specialiste_cabinet",
+      "code": "CONS_SPEC_CAB",
+      "name": "Médecin spécialiste (cabinet)",
+      "name_ar": "طبيب متخصص (عيادة)",
+      "tarif_conventionnel": 45,
+      "filiere_access": {
+        "public": "Orientation médecin famille",
+        "private_remb": "Obligatoire médecin famille → spécialiste"
+      },
+      "reimbursement": {
+        "public": {"ticket": "2-3 DT", "cnam_covers": "100% - ticket"},
+        "private_remb": {"rate": "70%", "cnam_pays": 31.5, "user_pays": 13.5}
+      }
+    },
+
+    {
+      "id": "consultation_dentiste_specialiste_cabinet",
+      "code": "CONS_DEN_SPEC_CAB",
+      "name": "Dentiste spécialiste (cabinet)",
+      "name_ar": "أخصائي أسنان (عيادة)",
+      "tarif_conventionnel": 45,
+      "filiere_access": {"public": "Direct", "private_remb": "Accès direct"},
+      "reimbursement": {
+        "public": {"ticket": "2-3 DT", "cnam_covers": "100% - ticket"},
+        "private_remb": {"rate": "50%", "cnam_pays": 22.5, "user_pays": 22.5}
+      }
+    },
+
+    {
+      "id": "consultation_sage_femme_cabinet",
+      "code": "CONS_SF_CAB",
+      "name": "Sage-femme (cabinet)",
+      "name_ar": "قابلة (عيادة)",
+      "tarif_conventionnel": 25,
+      "filiere_access": {
+        "public": "Direct (suivi grossesse)",
+        "private_remb": "Accès direct (exception)"
+      },
+      "reimbursement": {
+        "public": {"ticket": "1 DT", "cnam_covers": "100% - ticket"},
+        "private_remb": {"rate": "80%", "cnam_pays": 20, "user_pays": 5}
+      }
+    },
+
+    {
+      "id": "visite_domicile_generaliste",
+      "code": "VIS_GEN_DOM",
+      "name": "Visite domicile généraliste",
+      "name_ar": "زيارة منزلية طبيب عام",
+      "tarif_conventionnel": 60,
+      "filiere_access": {"public": "Conditionnel", "private_remb": "Justification requise"},
+      "reimbursement": {
+        "public": {"ticket": "3 DT", "cnam_covers": "100% - ticket"},
+        "private_remb": {"rate": "70%", "cnam_pays": 42, "user_pays": 18}
+      }
+    },
+
+    {
+      "id": "visite_domicile_dentiste",
+      "code": "VIS_DEN_DOM",
+      "name": "Visite domicile dentiste",
+      "name_ar": "زيارة منزلية طبيب أسنان",
+      "tarif_conventionnel": 50,
+      "filiere_access": {"public": "Accord préalable", "private_remb": "Rare"},
+      "reimbursement": {
+        "public": {"ticket": "3 DT", "cnam_covers": "100% - ticket"},
+        "private_remb": {"rate": "50%", "cnam_pays": 25, "user_pays": 25}
+      }
+    },
+
+    {
+      "id": "visite_domicile_specialiste",
+      "code": "VIS_SPEC_DOM",
+      "name": "Visite domicile spécialiste",
+      "name_ar": "زيارة منزلية متخصص",
+      "tarif_conventionnel": 75,
+      "filiere_access": {"public": "Accord préalable", "private_remb": "Cas grave uniquement"},
+      "reimbursement": {
+        "public": {"ticket": "5 DT", "cnam_covers": "100% - ticket"},
+        "private_remb": {"rate": "70%", "cnam_pays": 52.5, "user_pays": 22.5}
+      }
+    }
+  ],
+
+  "summary": {
+    "total_covered": 8,
+    "direct_access_private": ["consultation_dentiste_cabinet", "consultation_dentiste_specialiste_cabinet", "consultation_sage_femme_cabinet"],
+    "needs_prior_approval": ["visite_domicile_dentiste", "visite_domicile_specialiste"],
+    "dental_services": 3,
+    "orientation_required": ["consultation_specialiste_cabinet"]
+  },
+
+  "api_endpoints": {
+    "list": "/api/v1/public/services/consultations",
+    "get": "/api/v1/public/services/consultations/{id}",
+    "simulate": "/api/v1/public/simulator?service={id}"
+  }
+}

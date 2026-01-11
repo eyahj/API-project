@@ -1,0 +1,19 @@
+{
+  "id": "indemnite_maladie",
+  "code": "IND-02",
+  "name": "Demande d'indemnité de maladie",
+  "category": "benefits",
+  "icon": "🤒",
+  "when_to_use": "Document pour Demande d'indemnité de maladie",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/indemnite_maladie.pdf"
+  }
+}

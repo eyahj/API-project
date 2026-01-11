@@ -1,0 +1,37 @@
+{
+  "Index": {
+    "title": "CNAM - Portail d'Information et Services",
+    "hero_title": "Votre santé, notre priorité numérique",
+    "hero_subtitle": "Plateforme complète pour comprendre et gérer votre couverture santé CNAM en Tunisie.",
+    "cta_search": "Rechercher un médicament",
+    "cta_providers": "Trouver un prestataire"
+  },
+  "Auth": {
+    "login": "Connexion",
+    "register": "S'inscrire",
+    "email": "Email",
+    "password": "Mot de passe",
+    "login_button": "Se connecter",
+    "google_login": "Se connecter avec Google"
+  },
+  "Nav": {
+    "home": "Accueil",
+    "dashboard": "Tableau de Bord",
+    "profile": "Profil",
+    "logout": "Déconnexion"
+  },
+  "Sections": {
+    "a_title": "Comprendre la CNAM",
+    "a_desc": "Tout savoir sur votre couverture, exclusions et concepts clés.",
+    "b_title": "Vos Filières de Soins",
+    "b_desc": "Analysez et choisissez le parcours de soins (Public / Privé / Remboursement) adapté à vos besoins.",
+    "c_title": "Prestations & Actes",
+    "c_desc": "Consultations, hospitalisations, APCI et actes médicaux couverts.",
+    "d_title": "Médicaments & Appareils",
+    "d_desc": "Recherchez le prix et le taux de remboursement de vos médicaments.",
+    "e_title": "Carte des Prestataires",
+    "e_desc": "Trouvez les médecins, cliniques et pharmacies conventionnés près de chez vous.",
+    "f_title": "Documents & Procédures",
+    "f_desc": "Téléchargez les formulaires et suivez les guides administratifs."
+  }
+}

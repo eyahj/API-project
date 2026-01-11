@@ -1,0 +1,19 @@
+{
+  "id": "ap11",
+  "code": "AP11",
+  "name": "Demande de prise en charge de grands brûlés (Hôpital militaire de Tunis)",
+  "category": "prior_approval",
+  "icon": "🔥",
+  "when_to_use": "Document pour Demande de prise en charge de grands brûlés (Hôpital militaire de Tunis)",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/ap11_grands_brules.pdf"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "apci_request",
+  "code": "APCI-01",
+  "name": "Demande de prise en charge à 100% (APCI)",
+  "category": "apci",
+  "icon": "⚕️",
+  "when_to_use": "Pour obtenir la couverture intégrale des soins liés à une maladie chronique.",
+  "required_documents": [
+    "Dossier médical APCI rempli par le spécialiste",
+    "Analyses confirmant le diagnostic",
+    "Copie de la carte de soins"
+  ],
+  "where_to_submit": [
+    "Centre CNAM d'affiliation",
+    "Commission médicale régionale"
+  ],
+  "deadline": "Dès le diagnostic de la maladie",
+  "processing_time": "15 à 30 jours",
+  "download": {
+    "pdf": "/static/documents/APCI_FORM.pdf"
+  }
+}

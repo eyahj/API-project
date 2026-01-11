@@ -1,0 +1,1285 @@
+﻿{
+    "definitions":  {
+
+                    },
+    "info":  {
+                 "description":  "API documentation for CNAM coverage pathways, services, medications and medical devices.",
+                 "title":  "CNAM Information API",
+                 "version":  "1.0.0"
+             },
+    "paths":  {
+                  "/api/v1/public/section-a/coverage/exclusions":  {
+                                                                       "get":  {
+                                                                                   "responses":  {
+                                                                                                     "200":  {
+                                                                                                                 "description":  "List of exclusions that are not covered.",
+                                                                                                                 "schema":  {
+                                                                                                                                "properties":  {
+                                                                                                                                                   "data":  {
+                                                                                                                                                                "type":  "object"
+                                                                                                                                                            },
+                                                                                                                                                   "success":  {
+                                                                                                                                                                   "type":  "boolean"
+                                                                                                                                                               }
+                                                                                                                                               },
+                                                                                                                                "type":  "object"
+                                                                                                                            }
+                                                                                                             }
+                                                                                                 },
+                                                                                   "summary":  "Get coverage exclusions",
+                                                                                   "tags":  [
+                                                                                                "Section A: Overview"
+                                                                                            ]
+                                                                               }
+                                                                   },
+                  "/api/v1/public/section-a/coverage/scope":  {
+                                                                  "get":  {
+                                                                              "parameters":  [
+                                                                                                 {
+                                                                                                     "description":  "Filtering by category",
+                                                                                                     "in":  "query",
+                                                                                                     "name":  "category",
+                                                                                                     "type":  "string"
+                                                                                                 }
+                                                                                             ],
+                                                                              "responses":  {
+                                                                                                "200":  {
+                                                                                                            "description":  "List of items in the coverage scope.",
+                                                                                                            "schema":  {
+                                                                                                                           "properties":  {
+                                                                                                                                              "data":  {
+                                                                                                                                                           "type":  "object"
+                                                                                                                                                       },
+                                                                                                                                              "success":  {
+                                                                                                                                                              "type":  "boolean"
+                                                                                                                                                          }
+                                                                                                                                          },
+                                                                                                                           "type":  "object"
+                                                                                                                       }
+                                                                                                        }
+                                                                                            },
+                                                                              "summary":  "Get coverage scope information",
+                                                                              "tags":  [
+                                                                                           "Section A: Overview"
+                                                                                       ]
+                                                                          }
+                                                              },
+                  "/api/v1/public/section-a/key-concepts":  {
+                                                                "get":  {
+                                                                            "parameters":  [
+                                                                                               {
+                                                                                                   "description":  "Look for specific concept",
+                                                                                                   "in":  "query",
+                                                                                                   "name":  "concept",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                           ],
+                                                                            "responses":  {
+                                                                                              "200":  {
+                                                                                                          "description":  "Returns a list of core concepts or detailed conceptual explanation.",
+                                                                                                          "schema":  {
+                                                                                                                         "properties":  {
+                                                                                                                                            "data":  {
+                                                                                                                                                         "type":  "object"
+                                                                                                                                                     },
+                                                                                                                                            "success":  {
+                                                                                                                                                            "type":  "boolean"
+                                                                                                                                                        }
+                                                                                                                                        },
+                                                                                                                         "type":  "object"
+                                                                                                                     }
+                                                                                                      }
+                                                                                          },
+                                                                            "summary":  "Get key concepts",
+                                                                            "tags":  [
+                                                                                         "Section A: Overview"
+                                                                                     ]
+                                                                        }
+                                                            },
+                  "/api/v1/public/section-a/overview":  {
+                                                            "get":  {
+                                                                        "responses":  {
+                                                                                          "200":  {
+                                                                                                      "description":  "Returns a general overview of the section.",
+                                                                                                      "schema":  {
+                                                                                                                     "properties":  {
+                                                                                                                                        "data":  {
+                                                                                                                                                     "type":  "object"
+                                                                                                                                                 },
+                                                                                                                                        "success":  {
+                                                                                                                                                        "type":  "boolean"
+                                                                                                                                                    }
+                                                                                                                                    },
+                                                                                                                     "type":  "object"
+                                                                                                                 }
+                                                                                                  }
+                                                                                      },
+                                                                        "summary":  "Get Section A overview",
+                                                                        "tags":  [
+                                                                                     "Section A: Overview"
+                                                                                 ]
+                                                                    }
+                                                        },
+                  "/api/v1/public/section-b/filieres":  {
+                                                            "get":  {
+                                                                        "responses":  {
+                                                                                          "200":  {
+                                                                                                      "description":  "Returns all 3 healthcare pathways (Public, Private, Reimbursement)",
+                                                                                                      "schema":  {
+                                                                                                                     "properties":  {
+                                                                                                                                        "data":  {
+                                                                                                                                                     "items":  {
+                                                                                                                                                                   "type":  "object"
+                                                                                                                                                               },
+                                                                                                                                                     "type":  "array"
+                                                                                                                                                 }
+                                                                                                                                    },
+                                                                                                                     "type":  "object"
+                                                                                                                 }
+                                                                                                  }
+                                                                                      },
+                                                                        "summary":  "Get all healthcare pathways",
+                                                                        "tags":  [
+                                                                                     "Section B: Healthcare Pathways"
+                                                                                 ]
+                                                                    }
+                                                        },
+                  "/api/v1/public/section-b/filieres/calculator":  {
+                                                                       "post":  {
+                                                                                    "parameters":  [
+                                                                                                       {
+                                                                                                           "in":  "body",
+                                                                                                           "name":  "body",
+                                                                                                           "required":  true,
+                                                                                                           "schema":  {
+                                                                                                                          "properties":  {
+                                                                                                                                             "scenario":  {
+                                                                                                                                                              "properties":  {
+                                                                                                                                                                                 "consultation_type":  {
+                                                                                                                                                                                                           "enum":  "general specialist",
+                                                                                                                                                                                                           "type":  "string"
+                                                                                                                                                                                                       },
+                                                                                                                                                                                 "includes_analyses":  {
+                                                                                                                                                                                                           "type":  "boolean"
+                                                                                                                                                                                                       },
+                                                                                                                                                                                 "includes_medications":  {
+                                                                                                                                                                                                              "type":  "boolean"
+                                                                                                                                                                                                          }
+                                                                                                                                                                             },
+                                                                                                                                                              "type":  "object"
+                                                                                                                                                          }
+                                                                                                                                         },
+                                                                                                                          "type":  "object"
+                                                                                                                      }
+                                                                                                       }
+                                                                                                   ],
+                                                                                    "responses":  {
+                                                                                                      "200":  {
+                                                                                                                  "description":  "Cost breakdown for each filière"
+                                                                                                              }
+                                                                                                  },
+                                                                                    "summary":  "Calculate and compare costs across pathways",
+                                                                                    "tags":  [
+                                                                                                 "Section B: Healthcare Pathways"
+                                                                                             ]
+                                                                                }
+                                                                   },
+                  "/api/v1/public/section-b/filieres/compare":  {
+                                                                    "get":  {
+                                                                                "responses":  {
+                                                                                                  "200":  {
+                                                                                                              "description":  "Comprehensive comparison table and recommendations"
+                                                                                                          }
+                                                                                              },
+                                                                                "summary":  "Compare all 3 healthcare pathways",
+                                                                                "tags":  [
+                                                                                             "Section B: Healthcare Pathways"
+                                                                                         ]
+                                                                            }
+                                                                },
+                  "/api/v1/public/section-b/filieres/recommend":  {
+                                                                      "post":  {
+                                                                                   "parameters":  [
+                                                                                                      {
+                                                                                                          "in":  "body",
+                                                                                                          "name":  "body",
+                                                                                                          "required":  true,
+                                                                                                          "schema":  {
+                                                                                                                         "properties":  {
+                                                                                                                                            "answers":  {
+                                                                                                                                                            "properties":  {
+                                                                                                                                                                               "budget":  {
+                                                                                                                                                                                              "enum":  "limited moderate flexible",
+                                                                                                                                                                                              "type":  "string"
+                                                                                                                                                                                          },
+                                                                                                                                                                               "can_advance_money":  {
+                                                                                                                                                                                                         "type":  "boolean"
+                                                                                                                                                                                                     },
+                                                                                                                                                                               "preference":  {
+                                                                                                                                                                                                  "enum":  "public private no_preference",
+                                                                                                                                                                                                  "type":  "string"
+                                                                                                                                                                                              },
+                                                                                                                                                                               "priority":  {
+                                                                                                                                                                                                "enum":  "cost freedom simplicity",
+                                                                                                                                                                                                "type":  "string"
+                                                                                                                                                                                            }
+                                                                                                                                                                           },
+                                                                                                                                                            "type":  "object"
+                                                                                                                                                        }
+                                                                                                                                        },
+                                                                                                                         "type":  "object"
+                                                                                                                     }
+                                                                                                      }
+                                                                                                  ],
+                                                                                   "responses":  {
+                                                                                                     "200":  {
+                                                                                                                 "description":  "Recommendation results with reasoning"
+                                                                                                             },
+                                                                                                     "400":  {
+                                                                                                                 "description":  "Invalid request data"
+                                                                                                             }
+                                                                                                 },
+                                                                                   "summary":  "Get filière recommendation based on user profile",
+                                                                                   "tags":  [
+                                                                                                "Section B: Healthcare Pathways"
+                                                                                            ]
+                                                                               }
+                                                                  },
+                  "/api/v1/public/section-b/filieres/requirements/{filiere_id}":  {
+                                                                                      "get":  {
+                                                                                                  "parameters":  [
+                                                                                                                     {
+                                                                                                                         "description":  "Pathway ID (public, private, reimbursement)",
+                                                                                                                         "in":  "path",
+                                                                                                                         "name":  "filiere_id",
+                                                                                                                         "required":  true,
+                                                                                                                         "type":  "string"
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                                  "responses":  {
+                                                                                                                    "200":  {
+                                                                                                                                "description":  "List of documents and steps required."
+                                                                                                                            }
+                                                                                                                },
+                                                                                                  "summary":  "Get specific requirements for a filière",
+                                                                                                  "tags":  [
+                                                                                                               "Section B: Healthcare Pathways"
+                                                                                                           ]
+                                                                                              }
+                                                                                  },
+                  "/api/v1/public/section-b/filieres/{filiere_id}":  {
+                                                                         "get":  {
+                                                                                     "parameters":  [
+                                                                                                        {
+                                                                                                            "description":  "One of [\u0027public\u0027, \u0027private\u0027, \u0027reimbursement\u0027]",
+                                                                                                            "in":  "path",
+                                                                                                            "name":  "filiere_id",
+                                                                                                            "required":  true,
+                                                                                                            "type":  "string"
+                                                                                                        }
+                                                                                                    ],
+                                                                                     "responses":  {
+                                                                                                       "200":  {
+                                                                                                                   "description":  "Detailed information about the filière"
+                                                                                                               },
+                                                                                                       "400":  {
+                                                                                                                   "description":  "Invalid filiere_id"
+                                                                                                               },
+                                                                                                       "404":  {
+                                                                                                                   "description":  "Filière not found"
+                                                                                                               }
+                                                                                                   },
+                                                                                     "summary":  "Get requirements for a specific filière",
+                                                                                     "tags":  [
+                                                                                                  "Section B: Healthcare Pathways"
+                                                                                              ]
+                                                                                 }
+                                                                     },
+                  "/api/v1/public/section-b/health":  {
+                                                          "get":  {
+                                                                      "responses":  {
+                                                                                        "200":  {
+                                                                                                    "description":  "API health status."
+                                                                                                }
+                                                                                    },
+                                                                      "summary":  "Health check for Section B API",
+                                                                      "tags":  [
+                                                                                   "Section B: Healthcare Pathways"
+                                                                               ]
+                                                                  }
+                                                      },
+                  "/api/v1/public/section-c/apci":  {
+                                                        "get":  {
+                                                                    "responses":  {
+                                                                                      "200":  {
+                                                                                                  "description":  "Complete list of Affections de Longue Durée eligible for 100% coverage."
+                                                                                              }
+                                                                                  },
+                                                                    "summary":  "Get list of APCI diseases",
+                                                                    "tags":  [
+                                                                                 "Section C: Services \u0026 Medical Acts"
+                                                                             ]
+                                                                }
+                                                    },
+                  "/api/v1/public/section-c/apci/eligibility":  {
+                                                                    "get":  {
+                                                                                "parameters":  [
+                                                                                                   {
+                                                                                                       "description":  "Name of the disease to check",
+                                                                                                       "in":  "query",
+                                                                                                       "name":  "disease",
+                                                                                                       "type":  "string"
+                                                                                                   }
+                                                                                               ],
+                                                                                "responses":  {
+                                                                                                  "200":  {
+                                                                                                              "description":  "Eligibility status and related info."
+                                                                                                          }
+                                                                                              },
+                                                                                "summary":  "Check if a disease is eligible for APCI",
+                                                                                "tags":  [
+                                                                                             "Section C: Services \u0026 Medical Acts"
+                                                                                         ]
+                                                                            }
+                                                                },
+                  "/api/v1/public/section-c/apci/{apci_id}":  {
+                                                                  "get":  {
+                                                                              "parameters":  [
+                                                                                                 {
+                                                                                                     "description":  "ID of the APCI disease",
+                                                                                                     "in":  "path",
+                                                                                                     "name":  "apci_id",
+                                                                                                     "required":  true,
+                                                                                                     "type":  "string"
+                                                                                                 }
+                                                                                             ],
+                                                                              "responses":  {
+                                                                                                "200":  {
+                                                                                                            "description":  "Details and coverage explanation for the requested disease."
+                                                                                                        }
+                                                                                            },
+                                                                              "summary":  "Get details for an APCI disease",
+                                                                              "tags":  [
+                                                                                           "Section C: Services \u0026 Medical Acts"
+                                                                                       ]
+                                                                          }
+                                                              },
+                  "/api/v1/public/section-c/consultations":  {
+                                                                 "get":  {
+                                                                             "responses":  {
+                                                                                               "200":  {
+                                                                                                           "description":  "List of covered medical consultations with descriptions and coverage rates."
+                                                                                                       }
+                                                                                           },
+                                                                             "summary":  "Get list of covered consultations",
+                                                                             "tags":  [
+                                                                                          "Section C: Services \u0026 Medical Acts"
+                                                                                      ]
+                                                                         }
+                                                             },
+                  "/api/v1/public/section-c/health":  {
+                                                          "get":  {
+                                                                      "responses":  {
+                                                                                        "200":  {
+                                                                                                    "description":  "API health status."
+                                                                                                }
+                                                                                    },
+                                                                      "summary":  "Health check for Section C API",
+                                                                      "tags":  [
+                                                                                   "Section C: Services \u0026 Medical Acts"
+                                                                               ]
+                                                                  }
+                                                      },
+                  "/api/v1/public/section-c/hospitalizations":  {
+                                                                    "get":  {
+                                                                                "responses":  {
+                                                                                                  "200":  {
+                                                                                                              "description":  "List of all medical acts covered under hospitalization."
+                                                                                                          }
+                                                                                              },
+                                                                                "summary":  "Get list of covered hospitalization acts",
+                                                                                "tags":  [
+                                                                                             "Section C: Services \u0026 Medical Acts"
+                                                                                         ]
+                                                                            }
+                                                                },
+                  "/api/v1/public/section-c/hospitalizations/search/code":  {
+                                                                                "get":  {
+                                                                                            "parameters":  [
+                                                                                                               {
+                                                                                                                   "description":  "Official code of the act",
+                                                                                                                   "in":  "query",
+                                                                                                                   "name":  "code",
+                                                                                                                   "type":  "string"
+                                                                                                               }
+                                                                                                           ],
+                                                                                            "responses":  {
+                                                                                                              "200":  {
+                                                                                                                          "description":  "Hospitalization act matching the code."
+                                                                                                                      }
+                                                                                                          },
+                                                                                            "summary":  "Search hospitalization acts by code",
+                                                                                            "tags":  [
+                                                                                                         "Section C: Services \u0026 Medical Acts"
+                                                                                                     ]
+                                                                                        }
+                                                                            },
+                  "/api/v1/public/section-c/hospitalizations/{specialty_id}":  {
+                                                                                   "get":  {
+                                                                                               "parameters":  [
+                                                                                                                  {
+                                                                                                                      "description":  "ID of the specialty",
+                                                                                                                      "in":  "path",
+                                                                                                                      "name":  "specialty_id",
+                                                                                                                      "required":  true,
+                                                                                                                      "type":  "string"
+                                                                                                                  }
+                                                                                                              ],
+                                                                                               "responses":  {
+                                                                                                                 "200":  {
+                                                                                                                             "description":  "Hospitalization acts for the requested specialty."
+                                                                                                                         }
+                                                                                                             },
+                                                                                               "summary":  "Get hospitalization acts by specialty",
+                                                                                               "tags":  [
+                                                                                                            "Section C: Services \u0026 Medical Acts"
+                                                                                                        ]
+                                                                                           }
+                                                                               },
+                  "/api/v1/public/section-c/medical-acts":  {
+                                                                "get":  {
+                                                                            "responses":  {
+                                                                                              "200":  {
+                                                                                                          "description":  "Complete list of categorized medical and paramedical acts."
+                                                                                                      }
+                                                                                          },
+                                                                            "summary":  "Get overview of medical acts",
+                                                                            "tags":  [
+                                                                                         "Section C: Services \u0026 Medical Acts"
+                                                                                     ]
+                                                                        }
+                                                            },
+                  "/api/v1/public/section-c/medical-acts/prior-approval/{code}":  {
+                                                                                      "get":  {
+                                                                                                  "parameters":  [
+                                                                                                                     {
+                                                                                                                         "description":  "Official code of the act",
+                                                                                                                         "in":  "path",
+                                                                                                                         "name":  "code",
+                                                                                                                         "required":  true,
+                                                                                                                         "type":  "string"
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                                  "responses":  {
+                                                                                                                    "200":  {
+                                                                                                                                "description":  "Status of prior approval requirement."
+                                                                                                                            }
+                                                                                                                },
+                                                                                                  "summary":  "Check if a medical act requires prior approval",
+                                                                                                  "tags":  [
+                                                                                                               "Section C: Services \u0026 Medical Acts"
+                                                                                                           ]
+                                                                                              }
+                                                                                  },
+                  "/api/v1/public/section-c/medical-acts/search/code":  {
+                                                                            "get":  {
+                                                                                        "parameters":  [
+                                                                                                           {
+                                                                                                               "description":  "Official code of the act",
+                                                                                                               "in":  "query",
+                                                                                                               "name":  "code",
+                                                                                                               "type":  "string"
+                                                                                                           }
+                                                                                                       ],
+                                                                                        "responses":  {
+                                                                                                          "200":  {
+                                                                                                                      "description":  "Medical act matching the code."
+                                                                                                                  }
+                                                                                                      },
+                                                                                        "summary":  "Search medical acts by code",
+                                                                                        "tags":  [
+                                                                                                     "Section C: Services \u0026 Medical Acts"
+                                                                                                 ]
+                                                                                    }
+                                                                        },
+                  "/api/v1/public/section-c/medical-acts/{category_id}":  {
+                                                                              "get":  {
+                                                                                          "parameters":  [
+                                                                                                             {
+                                                                                                                 "description":  "ID of the category",
+                                                                                                                 "in":  "path",
+                                                                                                                 "name":  "category_id",
+                                                                                                                 "required":  true,
+                                                                                                                 "type":  "string"
+                                                                                                             }
+                                                                                                         ],
+                                                                                          "responses":  {
+                                                                                                            "200":  {
+                                                                                                                        "description":  "Medical acts for the requested category."
+                                                                                                                    }
+                                                                                                        },
+                                                                                          "summary":  "Get medical acts by category",
+                                                                                          "tags":  [
+                                                                                                       "Section C: Services \u0026 Medical Acts"
+                                                                                                   ]
+                                                                                      }
+                                                                          },
+                  "/api/v1/public/section-c/services":  {
+                                                            "get":  {
+                                                                        "responses":  {
+                                                                                          "200":  {
+                                                                                                      "description":  "Returns a summary of covered consultations, hospitalizations, and APCI diseases."
+                                                                                                  }
+                                                                                      },
+                                                                        "summary":  "Get overview of all medical services",
+                                                                        "tags":  [
+                                                                                     "Section C: Services \u0026 Medical Acts"
+                                                                                 ]
+                                                                    }
+                                                        },
+                  "/api/v1/public/section-c/services/search":  {
+                                                                   "get":  {
+                                                                               "parameters":  [
+                                                                                                  {
+                                                                                                      "description":  "Search query",
+                                                                                                      "in":  "query",
+                                                                                                      "name":  "q",
+                                                                                                      "type":  "string"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "description":  "Filter by category",
+                                                                                                      "in":  "query",
+                                                                                                      "name":  "category",
+                                                                                                      "type":  "string"
+                                                                                                  }
+                                                                                              ],
+                                                                               "responses":  {
+                                                                                                 "200":  {
+                                                                                                             "description":  "List of services matching the search criteria."
+                                                                                                         }
+                                                                                             },
+                                                                               "summary":  "Search for medical services",
+                                                                               "tags":  [
+                                                                                            "Section C: Services \u0026 Medical Acts"
+                                                                                        ]
+                                                                           }
+                                                               },
+                  "/api/v1/public/section-c/services/{service_id}":  {
+                                                                         "get":  {
+                                                                                     "parameters":  [
+                                                                                                        {
+                                                                                                            "description":  "ID of the service to check",
+                                                                                                            "in":  "path",
+                                                                                                            "name":  "service_id",
+                                                                                                            "required":  true,
+                                                                                                            "type":  "string"
+                                                                                                        }
+                                                                                                    ],
+                                                                                     "responses":  {
+                                                                                                       "200":  {
+                                                                                                                   "description":  "Coverage details for the requested service."
+                                                                                                               }
+                                                                                                   },
+                                                                                     "summary":  "Check coverage for a specific medical service",
+                                                                                     "tags":  [
+                                                                                                  "Section C: Services \u0026 Medical Acts"
+                                                                                              ]
+                                                                                 }
+                                                                     },
+                  "/api/v1/public/section-d/devices":  {
+                                                           "get":  {
+                                                                       "parameters":  [
+                                                                                          {
+                                                                                              "in":  "query",
+                                                                                              "name":  "category",
+                                                                                              "type":  "string"
+                                                                                          },
+                                                                                          {
+                                                                                              "in":  "query",
+                                                                                              "name":  "type",
+                                                                                              "type":  "string"
+                                                                                          },
+                                                                                          {
+                                                                                              "enum":  [
+                                                                                                           "child",
+                                                                                                           "adult"
+                                                                                                       ],
+                                                                                              "in":  "query",
+                                                                                              "name":  "age_group",
+                                                                                              "type":  "string"
+                                                                                          }
+                                                                                      ],
+                                                                       "responses":  {
+                                                                                         "200":  {
+                                                                                                     "description":  "List of medical devices."
+                                                                                                 }
+                                                                                     },
+                                                                       "summary":  "Get all medical devices",
+                                                                       "tags":  [
+                                                                                    "Section D: Medications \u0026 Devices"
+                                                                                ]
+                                                                   }
+                                                       },
+                  "/api/v1/public/section-d/devices/categories":  {
+                                                                      "get":  {
+                                                                                  "responses":  {
+                                                                                                    "200":  {
+                                                                                                                "description":  "List of all available device categories and types with counts."
+                                                                                                            }
+                                                                                                },
+                                                                                  "summary":  "Get all device categories",
+                                                                                  "tags":  [
+                                                                                               "Section D: Medications \u0026 Devices"
+                                                                                           ]
+                                                                              }
+                                                                  },
+                  "/api/v1/public/section-d/devices/search":  {
+                                                                  "get":  {
+                                                                              "parameters":  [
+                                                                                                 {
+                                                                                                     "description":  "Search query (name or code)",
+                                                                                                     "in":  "query",
+                                                                                                     "name":  "q",
+                                                                                                     "required":  true,
+                                                                                                     "type":  "string"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "default":  20,
+                                                                                                     "in":  "query",
+                                                                                                     "name":  "limit",
+                                                                                                     "type":  "integer"
+                                                                                                 }
+                                                                                             ],
+                                                                              "responses":  {
+                                                                                                "200":  {
+                                                                                                            "description":  "Search results."
+                                                                                                        }
+                                                                                            },
+                                                                              "summary":  "Search medical devices",
+                                                                              "tags":  [
+                                                                                           "Section D: Medications \u0026 Devices"
+                                                                                       ]
+                                                                          }
+                                                              },
+                  "/api/v1/public/section-d/devices/stats":  {
+                                                                 "get":  {
+                                                                             "responses":  {
+                                                                                               "200":  {
+                                                                                                           "description":  "Statistics about total devices, categories, and age groups."
+                                                                                                       }
+                                                                                           },
+                                                                             "summary":  "Get medical devices database statistics",
+                                                                             "tags":  [
+                                                                                          "Section D: Medications \u0026 Devices"
+                                                                                      ]
+                                                                         }
+                                                             },
+                  "/api/v1/public/section-d/devices/{code}":  {
+                                                                  "get":  {
+                                                                              "parameters":  [
+                                                                                                 {
+                                                                                                     "description":  "Device code",
+                                                                                                     "in":  "path",
+                                                                                                     "name":  "code",
+                                                                                                     "required":  true,
+                                                                                                     "type":  "string"
+                                                                                                 }
+                                                                                             ],
+                                                                              "responses":  {
+                                                                                                "200":  {
+                                                                                                            "description":  "Detailed medical device information."
+                                                                                                        },
+                                                                                                "404":  {
+                                                                                                            "description":  "Device not found."
+                                                                                                        }
+                                                                                            },
+                                                                              "summary":  "Get device details",
+                                                                              "tags":  [
+                                                                                           "Section D: Medications \u0026 Devices"
+                                                                                       ]
+                                                                          }
+                                                              },
+                  "/api/v1/public/section-d/health":  {
+                                                          "get":  {
+                                                                      "responses":  {
+                                                                                        "200":  {
+                                                                                                    "description":  "API health status."
+                                                                                                }
+                                                                                    },
+                                                                      "summary":  "Health check for Section D API",
+                                                                      "tags":  [
+                                                                                   "Section D: Medications \u0026 Devices"
+                                                                               ]
+                                                                  }
+                                                      },
+                  "/api/v1/public/section-d/medications":  {
+                                                               "get":  {
+                                                                           "parameters":  [
+                                                                                              {
+                                                                                                  "default":  1,
+                                                                                                  "in":  "query",
+                                                                                                  "name":  "page",
+                                                                                                  "type":  "integer"
+                                                                                              },
+                                                                                              {
+                                                                                                  "default":  50,
+                                                                                                  "in":  "query",
+                                                                                                  "name":  "per_page",
+                                                                                                  "type":  "integer"
+                                                                                              },
+                                                                                              {
+                                                                                                  "default":  false,
+                                                                                                  "in":  "query",
+                                                                                                  "name":  "covered_only",
+                                                                                                  "type":  "boolean"
+                                                                                              },
+                                                                                              {
+                                                                                                  "description":  "Category (E, V, I)",
+                                                                                                  "in":  "query",
+                                                                                                  "name":  "category",
+                                                                                                  "type":  "string"
+                                                                                              },
+                                                                                              {
+                                                                                                  "in":  "query",
+                                                                                                  "name":  "min_reimbursement",
+                                                                                                  "type":  "integer"
+                                                                                              }
+                                                                                          ],
+                                                                           "responses":  {
+                                                                                             "200":  {
+                                                                                                         "description":  "Paginated list of medications."
+                                                                                                     }
+                                                                                         },
+                                                                           "summary":  "Get all medications with filtering",
+                                                                           "tags":  [
+                                                                                        "Section D: Medications \u0026 Devices"
+                                                                                    ]
+                                                                       }
+                                                           },
+                  "/api/v1/public/section-d/medications/by-dci/{dci}":  {
+                                                                            "get":  {
+                                                                                        "parameters":  [
+                                                                                                           {
+                                                                                                               "description":  "Active ingredient name (DCI)",
+                                                                                                               "in":  "path",
+                                                                                                               "name":  "dci",
+                                                                                                               "required":  true,
+                                                                                                               "type":  "string"
+                                                                                                           },
+                                                                                                           {
+                                                                                                               "default":  "price",
+                                                                                                               "enum":  [
+                                                                                                                            "price",
+                                                                                                                            "name"
+                                                                                                                        ],
+                                                                                                               "in":  "query",
+                                                                                                               "name":  "sort_by",
+                                                                                                               "type":  "string"
+                                                                                                           },
+                                                                                                           {
+                                                                                                               "default":  false,
+                                                                                                               "in":  "query",
+                                                                                                               "name":  "covered_only",
+                                                                                                               "type":  "boolean"
+                                                                                                           }
+                                                                                                       ],
+                                                                                        "responses":  {
+                                                                                                          "200":  {
+                                                                                                                      "description":  "List of medications with the specified DCI."
+                                                                                                                  }
+                                                                                                      },
+                                                                                        "summary":  "Get medications by DCI",
+                                                                                        "tags":  [
+                                                                                                     "Section D: Medications \u0026 Devices"
+                                                                                                 ]
+                                                                                    }
+                                                                        },
+                  "/api/v1/public/section-d/medications/search":  {
+                                                                      "get":  {
+                                                                                  "parameters":  [
+                                                                                                     {
+                                                                                                         "description":  "Search query (name or DCI)",
+                                                                                                         "in":  "query",
+                                                                                                         "name":  "q",
+                                                                                                         "required":  true,
+                                                                                                         "type":  "string"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "in":  "query",
+                                                                                                         "name":  "covered_only",
+                                                                                                         "type":  "boolean"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "default":  20,
+                                                                                                         "in":  "query",
+                                                                                                         "name":  "limit",
+                                                                                                         "type":  "integer"
+                                                                                                     }
+                                                                                                 ],
+                                                                                  "responses":  {
+                                                                                                    "200":  {
+                                                                                                                "description":  "Search results."
+                                                                                                            }
+                                                                                                },
+                                                                                  "summary":  "Search medications",
+                                                                                  "tags":  [
+                                                                                               "Section D: Medications \u0026 Devices"
+                                                                                           ]
+                                                                              }
+                                                                  },
+                  "/api/v1/public/section-d/medications/stats":  {
+                                                                     "get":  {
+                                                                                 "responses":  {
+                                                                                                   "200":  {
+                                                                                                               "description":  "Statistics about total medications, coverage, and price ranges."
+                                                                                                           }
+                                                                                               },
+                                                                                 "summary":  "Get medication database statistics",
+                                                                                 "tags":  [
+                                                                                              "Section D: Medications \u0026 Devices"
+                                                                                          ]
+                                                                             }
+                                                                 },
+                  "/api/v1/public/section-d/medications/{code_pct}":  {
+                                                                          "get":  {
+                                                                                      "parameters":  [
+                                                                                                         {
+                                                                                                             "description":  "Medication code (CODE_PCT)",
+                                                                                                             "in":  "path",
+                                                                                                             "name":  "code_pct",
+                                                                                                             "required":  true,
+                                                                                                             "type":  "string"
+                                                                                                         }
+                                                                                                     ],
+                                                                                      "responses":  {
+                                                                                                        "200":  {
+                                                                                                                    "description":  "Detailed medication information."
+                                                                                                                },
+                                                                                                        "404":  {
+                                                                                                                    "description":  "Medication not found."
+                                                                                                                }
+                                                                                                    },
+                                                                                      "summary":  "Get medication details",
+                                                                                      "tags":  [
+                                                                                                   "Section D: Medications \u0026 Devices"
+                                                                                               ]
+                                                                                  }
+                                                                      },
+                  "/api/v1/public/section-d/reimbursement-info":  {
+                                                                      "get":  {
+                                                                                  "responses":  {
+                                                                                                    "200":  {
+                                                                                                                "description":  "Information about medication categories (E, V, I) and prior authorization codes."
+                                                                                                            }
+                                                                                                },
+                                                                                  "summary":  "Get general reimbursement categories information",
+                                                                                  "tags":  [
+                                                                                               "Section D: Medications \u0026 Devices"
+                                                                                           ]
+                                                                              }
+                                                                  },
+                  "/api/v1/public/section-e/bounds":  {
+                                                          "get":  {
+                                                                      "parameters":  [
+                                                                                         {
+                                                                                             "default":  "tunisia",
+                                                                                             "description":  "Entity type to calculate bounds for",
+                                                                                             "enum":  [
+                                                                                                          "tunisia",
+                                                                                                          "clinics",
+                                                                                                          "providers",
+                                                                                                          "all"
+                                                                                                      ],
+                                                                                             "in":  "query",
+                                                                                             "name":  "type",
+                                                                                             "type":  "string"
+                                                                                         },
+                                                                                         {
+                                                                                             "description":  "Limit bounds to a specific governorate",
+                                                                                             "in":  "query",
+                                                                                             "name":  "gouvernorat",
+                                                                                             "type":  "string"
+                                                                                         }
+                                                                                     ],
+                                                                      "responses":  {
+                                                                                        "200":  {
+                                                                                                    "description":  "Map coordinates for bounding box"
+                                                                                                }
+                                                                                    },
+                                                                      "summary":  "Get geographic bounds for map display",
+                                                                      "tags":  [
+                                                                                   "Section E: Healthcare Cartography"
+                                                                               ]
+                                                                  }
+                                                      },
+                  "/api/v1/public/section-e/clinics":  {
+                                                           "get":  {
+                                                                       "parameters":  [
+                                                                                          {
+                                                                                              "description":  "Filter by governorate",
+                                                                                              "in":  "query",
+                                                                                              "name":  "gouvernorat",
+                                                                                              "type":  "string"
+                                                                                          },
+                                                                                          {
+                                                                                              "description":  "Comma-separated list of services (chirurgie,scanner,irm,cardio,litho)",
+                                                                                              "in":  "query",
+                                                                                              "name":  "services",
+                                                                                              "type":  "string"
+                                                                                          },
+                                                                                          {
+                                                                                              "description":  "Text search in clinic name",
+                                                                                              "in":  "query",
+                                                                                              "name":  "search",
+                                                                                              "type":  "string"
+                                                                                          },
+                                                                                          {
+                                                                                              "in":  "query",
+                                                                                              "name":  "near_lat",
+                                                                                              "type":  "number"
+                                                                                          },
+                                                                                          {
+                                                                                              "in":  "query",
+                                                                                              "name":  "near_lng",
+                                                                                              "type":  "number"
+                                                                                          },
+                                                                                          {
+                                                                                              "default":  10,
+                                                                                              "in":  "query",
+                                                                                              "name":  "radius_km",
+                                                                                              "type":  "number"
+                                                                                          },
+                                                                                          {
+                                                                                              "default":  50,
+                                                                                              "in":  "query",
+                                                                                              "name":  "limit",
+                                                                                              "type":  "integer"
+                                                                                          },
+                                                                                          {
+                                                                                              "default":  0,
+                                                                                              "in":  "query",
+                                                                                              "name":  "offset",
+                                                                                              "type":  "integer"
+                                                                                          }
+                                                                                      ],
+                                                                       "responses":  {
+                                                                                         "200":  {
+                                                                                                     "description":  "A list of clinics"
+                                                                                                 }
+                                                                                     },
+                                                                       "summary":  "Get list of CNAM-affiliated clinics with optional filtering",
+                                                                       "tags":  [
+                                                                                    "Section E: Healthcare Cartography"
+                                                                                ]
+                                                                   }
+                                                       },
+                  "/api/v1/public/section-e/clinics/{clinic_id}":  {
+                                                                       "get":  {
+                                                                                   "parameters":  [
+                                                                                                      {
+                                                                                                          "description":  "Unique identifier of the clinic",
+                                                                                                          "in":  "path",
+                                                                                                          "name":  "clinic_id",
+                                                                                                          "required":  true,
+                                                                                                          "type":  "string"
+                                                                                                      }
+                                                                                                  ],
+                                                                                   "responses":  {
+                                                                                                     "200":  {
+                                                                                                                 "description":  "Clinic details"
+                                                                                                             },
+                                                                                                     "404":  {
+                                                                                                                 "description":  "Clinic not found"
+                                                                                                             }
+                                                                                                 },
+                                                                                   "summary":  "Get detailed information about a specific clinic",
+                                                                                   "tags":  [
+                                                                                                "Section E: Healthcare Cartography"
+                                                                                            ]
+                                                                               }
+                                                                   },
+                  "/api/v1/public/section-e/clusters":  {
+                                                            "get":  {
+                                                                        "parameters":  [
+                                                                                           {
+                                                                                               "default":  "all",
+                                                                                               "enum":  [
+                                                                                                            "clinics",
+                                                                                                            "providers",
+                                                                                                            "all"
+                                                                                                        ],
+                                                                                               "in":  "query",
+                                                                                               "name":  "type",
+                                                                                               "type":  "string"
+                                                                                           },
+                                                                                           {
+                                                                                               "in":  "query",
+                                                                                               "name":  "gouvernorat",
+                                                                                               "type":  "string"
+                                                                                           },
+                                                                                           {
+                                                                                               "default":  2.0,
+                                                                                               "description":  "Minimum distance between clusters",
+                                                                                               "in":  "query",
+                                                                                               "name":  "threshold_km",
+                                                                                               "type":  "number"
+                                                                                           }
+                                                                                       ],
+                                                                        "responses":  {
+                                                                                          "200":  {
+                                                                                                      "description":  "List of clusters and individual entities"
+                                                                                                  }
+                                                                                      },
+                                                                        "summary":  "Get clustered entities for map display",
+                                                                        "tags":  [
+                                                                                     "Section E: Healthcare Cartography"
+                                                                                 ]
+                                                                    }
+                                                        },
+                  "/api/v1/public/section-e/providers":  {
+                                                             "get":  {
+                                                                         "parameters":  [
+                                                                                            {
+                                                                                                "description":  "Filter by governorate",
+                                                                                                "in":  "query",
+                                                                                                "name":  "gouvernorat",
+                                                                                                "type":  "string"
+                                                                                            },
+                                                                                            {
+                                                                                                "description":  "Filter by specialty (e.g. CARDIOLOGIE)",
+                                                                                                "in":  "query",
+                                                                                                "name":  "specialite",
+                                                                                                "type":  "string"
+                                                                                            },
+                                                                                            {
+                                                                                                "description":  "Filter by category (doctor, pharmacy, laboratory, etc.)",
+                                                                                                "in":  "query",
+                                                                                                "name":  "categorie",
+                                                                                                "type":  "string"
+                                                                                            },
+                                                                                            {
+                                                                                                "description":  "Filter by locality",
+                                                                                                "in":  "query",
+                                                                                                "name":  "localite",
+                                                                                                "type":  "string"
+                                                                                            },
+                                                                                            {
+                                                                                                "default":  true,
+                                                                                                "description":  "Show only CNAM-affiliated providers",
+                                                                                                "in":  "query",
+                                                                                                "name":  "conventionne_only",
+                                                                                                "type":  "boolean"
+                                                                                            },
+                                                                                            {
+                                                                                                "description":  "Filter by providers capable of APC",
+                                                                                                "in":  "query",
+                                                                                                "name":  "apc_capable",
+                                                                                                "type":  "boolean"
+                                                                                            },
+                                                                                            {
+                                                                                                "description":  "Text search in name",
+                                                                                                "in":  "query",
+                                                                                                "name":  "search",
+                                                                                                "type":  "string"
+                                                                                            },
+                                                                                            {
+                                                                                                "in":  "query",
+                                                                                                "name":  "near_lat",
+                                                                                                "type":  "number"
+                                                                                            },
+                                                                                            {
+                                                                                                "in":  "query",
+                                                                                                "name":  "near_lng",
+                                                                                                "type":  "number"
+                                                                                            },
+                                                                                            {
+                                                                                                "default":  10,
+                                                                                                "in":  "query",
+                                                                                                "name":  "radius_km",
+                                                                                                "type":  "number"
+                                                                                            },
+                                                                                            {
+                                                                                                "default":  50,
+                                                                                                "in":  "query",
+                                                                                                "name":  "limit",
+                                                                                                "type":  "integer"
+                                                                                            },
+                                                                                            {
+                                                                                                "default":  0,
+                                                                                                "in":  "query",
+                                                                                                "name":  "offset",
+                                                                                                "type":  "integer"
+                                                                                            }
+                                                                                        ],
+                                                                         "responses":  {
+                                                                                           "200":  {
+                                                                                                       "description":  "A list of providers"
+                                                                                                   }
+                                                                                       },
+                                                                         "summary":  "Get list of healthcare providers with optional filtering",
+                                                                         "tags":  [
+                                                                                      "Section E: Healthcare Cartography"
+                                                                                  ]
+                                                                     }
+                                                         },
+                  "/api/v1/public/section-e/providers/{provider_id}":  {
+                                                                           "get":  {
+                                                                                       "parameters":  [
+                                                                                                          {
+                                                                                                              "description":  "Unique identifier of the provider",
+                                                                                                              "in":  "path",
+                                                                                                              "name":  "provider_id",
+                                                                                                              "required":  true,
+                                                                                                              "type":  "integer"
+                                                                                                          }
+                                                                                                      ],
+                                                                                       "responses":  {
+                                                                                                         "200":  {
+                                                                                                                     "description":  "Provider details"
+                                                                                                                 },
+                                                                                                         "404":  {
+                                                                                                                     "description":  "Provider not found"
+                                                                                                                 }
+                                                                                                     },
+                                                                                       "summary":  "Get detailed information about a specific healthcare provider",
+                                                                                       "tags":  [
+                                                                                                    "Section E: Healthcare Cartography"
+                                                                                                ]
+                                                                                   }
+                                                                       },
+                  "/api/v1/public/section-e/services":  {
+                                                            "get":  {
+                                                                        "responses":  {
+                                                                                          "200":  {
+                                                                                                      "description":  "Master list of available filtering options"
+                                                                                                  }
+                                                                                      },
+                                                                        "summary":  "Get list of all available services and specialties",
+                                                                        "tags":  [
+                                                                                     "Section E: Healthcare Cartography"
+                                                                                 ]
+                                                                    }
+                                                        },
+                  "/api/v1/public/section-e/stats/gouvernorats":  {
+                                                                      "get":  {
+                                                                                  "responses":  {
+                                                                                                    "200":  {
+                                                                                                                "description":  "Statistics including clinic and provider counts"
+                                                                                                            }
+                                                                                                },
+                                                                                  "summary":  "Get healthcare statistics by governorate",
+                                                                                  "tags":  [
+                                                                                               "Section E: Healthcare Cartography"
+                                                                                           ]
+                                                                              }
+                                                                  },
+                  "/api/v1/public/section-f/":  {
+                                                    "get":  {
+                                                                "parameters":  [
+                                                                                   {
+                                                                                       "description":  "Filter by category ID",
+                                                                                       "in":  "query",
+                                                                                       "name":  "category",
+                                                                                       "type":  "string"
+                                                                                   }
+                                                                               ],
+                                                                "responses":  {
+                                                                                  "200":  {
+                                                                                              "description":  "List of documents with summary information."
+                                                                                          }
+                                                                              },
+                                                                "summary":  "List all documents or filter by category",
+                                                                "tags":  [
+                                                                             "Section F: Documents \u0026 Procedures"
+                                                                         ]
+                                                            }
+                                                },
+                  "/api/v1/public/section-f/categories":  {
+                                                              "get":  {
+                                                                          "responses":  {
+                                                                                            "200":  {
+                                                                                                        "description":  "List of categories with icons and descriptions."
+                                                                                                    }
+                                                                                        },
+                                                                          "summary":  "Get all document categories",
+                                                                          "tags":  [
+                                                                                       "Section F: Documents \u0026 Procedures"
+                                                                                   ]
+                                                                      }
+                                                          },
+                  "/api/v1/public/section-f/search":  {
+                                                          "get":  {
+                                                                      "parameters":  [
+                                                                                         {
+                                                                                             "description":  "Search query",
+                                                                                             "in":  "query",
+                                                                                             "name":  "q",
+                                                                                             "required":  true,
+                                                                                             "type":  "string"
+                                                                                         }
+                                                                                     ],
+                                                                      "responses":  {
+                                                                                        "200":  {
+                                                                                                    "description":  "List of matching documents."
+                                                                                                }
+                                                                                    },
+                                                                      "summary":  "Search documents by name or code",
+                                                                      "tags":  [
+                                                                                   "Section F: Documents \u0026 Procedures"
+                                                                               ]
+                                                                  }
+                                                      },
+                  "/api/v1/public/section-f/{doc_id}":  {
+                                                            "get":  {
+                                                                        "parameters":  [
+                                                                                           {
+                                                                                               "description":  "ID of the document (e.g., bs1)",
+                                                                                               "in":  "path",
+                                                                                               "name":  "doc_id",
+                                                                                               "required":  true,
+                                                                                               "type":  "string"
+                                                                                           }
+                                                                                       ],
+                                                                        "responses":  {
+                                                                                          "200":  {
+                                                                                                      "description":  "Full details including requirements, deadlines, and download link."
+                                                                                                  },
+                                                                                          "404":  {
+                                                                                                      "description":  "Document not found."
+                                                                                                  }
+                                                                                      },
+                                                                        "summary":  "Get full details for a specific document",
+                                                                        "tags":  [
+                                                                                     "Section F: Documents \u0026 Procedures"
+                                                                                 ]
+                                                                    }
+                                                        }
+              },
+    "swagger":  "2.0",
+    "tags":  [
+                 {
+                     "description":  "General information about CNAM coverage and scope.",
+                     "name":  "Section A: Overview"
+                 },
+                 {
+                     "description":  "Endpoints related to healthcare filières and cost calculators.",
+                     "name":  "Section B: Healthcare Pathways"
+                 },
+                 {
+                     "description":  "Details about consultations, hospitalizations, medical acts, and APCI.",
+                     "name":  "Section C: Services \u0026 Medical Acts"
+                 },
+                 {
+                     "description":  "Lookup and search for medications and medical devices.",
+                     "name":  "Section D: Medications \u0026 Devices"
+                 },
+                 {
+                     "description":  "Search for clinics, healthcare providers, and interactive map data.",
+                     "name":  "Section E: Healthcare Cartography"
+                 },
+                 {
+                     "description":  "Catalog of CNAM forms, administrative procedures, and required documents.",
+                     "name":  "Section F: Documents \u0026 Procedures"
+                 }
+             ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "public",
+  "name": "Filière Publique",
+  "name_ar": "المسلك العام",
+  "tagline": "Accès aux soins dans les établissements de santé publics",
+
+  "overview": {
+    "short_description": "La filière publique permet aux assurés CNAM d’accéder aux soins de santé dans les structures publiques et parapubliques conventionnées, avec un coût maîtrisé et un paiement simplifié."
+  },
+
+  "best_for": {
+    "profiles": [
+      "Vous consultez principalement dans le secteur public",
+      "Vous souhaitez limiter vos dépenses de santé",
+      "Vous préférez éviter l’avance des frais médicaux"
+    ],
+    "icon": "🏥"
+  },
+
+  "scope_of_care": {
+    "description": "Cette filière donne accès à la majorité des soins médicaux fournis par les hôpitaux, centres de santé et policliniques publiques conventionnées avec la CNAM.",
+    "included_services": [
+      "Consultations médicales",
+      "Examens et analyses",
+      "Actes médicaux",
+      "Hospitalisations",
+      "Médicaments délivrés dans le cadre public"
+    ]
+  },
+
+  "how_it_works": {
+    "simple_explanation": "L’assuré consulte un établissement public conventionné. La CNAM règle directement la majeure partie des frais, et l’assuré paie uniquement sa part.",
+    "key_principle": "Application du tiers payant avec un ticket modérateur réduit et plafonné selon le régime d’affiliation.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Choisir une structure publique",
+        "description": "L’assuré se rend dans un hôpital, centre de santé ou policlinique publique conventionnée avec la CNAM."
+      },
+      {
+        "step": 2,
+        "title": "Recevoir les soins",
+        "description": "Les soins sont dispensés selon les règles de la filière publique."
+      },
+      {
+        "step": 3,
+        "title": "Paiement simplifié",
+        "description": "La CNAM paie directement l’établissement. L’assuré règle uniquement le ticket modérateur."
+      }
+    ]
+  },
+
+  "payment_method": {
+    "type": "Tiers payant",
+    "explanation": "Dans la filière publique, l’assuré n’avance pas la totalité des frais médicaux. Le règlement est effectué directement entre la CNAM et l’établissement de santé."
+  },
+
+  "advantages": [
+    "Coût de prise en charge maîtrisé",
+    "Absence d’avance de frais pour la majorité des soins",
+    "Accès aux structures de santé publiques",
+    "Simplicité des démarches pour l’assuré"
+  ],
+
+  "limitations": [
+    "Choix du médecin ou de l’établissement limité au secteur public",
+    "Délais d’attente variables selon les structures",
+    "Moins de flexibilité par rapport aux autres filières"
+  ],
+
+  "real_life_example": {
+    "scenario": "Consultation et examens dans un hôpital public",
+    "summary": "L’assuré bénéficie des soins sans avancer la majorité des frais, avec un reste à charge limité."
+  },
+
+  "when_to_choose": [
+    "Si vous privilégiez un coût réduit plutôt que le libre choix du médecin",
+    "Si vous consultez essentiellement dans le secteur public",
+    "Si vous souhaitez un parcours de soins simple et encadré"
+  ],
+
+  "faqs": [
+    {
+      "question": "Puis-je consulter n’importe quel établissement public ?",
+      "answer": "Oui, à condition que l’établissement soit conventionné avec la CNAM."
+    },
+    {
+      "question": "Dois-je avancer les frais ?",
+      "answer": "Non, la filière publique fonctionne principalement avec le système du tiers payant."
+    }
+  ],
+
+  "next_actions": [
+    {
+      "title": "Trouver une structure publique proche",
+      "link": "/public/providers?sector=public",
+      "icon": "🔍"
+    },
+    {
+      "title": "Comparer avec les autres filières",
+      "link": "/public/filieres",
+      "icon": "⚖️"
+    }
+  ]
+}

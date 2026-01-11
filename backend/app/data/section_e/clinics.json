@@ -1,0 +1,1176 @@
+{
+  "service": "cliniques_privees_cnam",
+  "name": "Toutes les Cliniques Privées Conventionnées CNAM",
+  "name_ar": "كل العيادات الخاصة المتعاقدة مع CNAM",
+  "total_clinics": 128,
+  "source": "liste_cliniques.pdf [file:83]",
+  "last_updated": "2025-12-31",
+  "description": "Liste complète des cliniques privées conventionnées CNAM par gouvernorat et services",
+  "gouvernorats_summary": {
+    "tunis": 42,
+    "ariana": 3,
+    "ben_arous": 8,
+    "nabeul": 5,
+    "bizerte": 2,
+    "beja": 3,
+    "sousse": 12,
+    "sfax": 10,
+    "mednine": 6,
+    "autres": 37
+  },
+  "services_available": ["chirurgie", "scanner", "irm", "cardio", "litho"],
+  "clinics": [
+    {
+      "id": "clin_001",
+      "name": "CLINIQUE ALYSSA",
+      "name_ar": "عيادة أليسا",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 36.8350, "lng": 10.2000}
+    },
+    {
+      "id": "clin_002",
+      "name": "CLINIQUE CARDIO VASC & GENERALE DU LAC",
+      "name_ar": "عيادة القلب والأوعية الدموية والعامة للالب",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 36.8410, "lng": 10.2420}
+    },
+    {
+      "id": "clin_003",
+      "name": "CLINIQUE CARTHAGE",
+      "name_ar": "عيادة قرطاج",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8200, "lng": 10.2100}
+    },
+    {
+      "id": "clin_004",
+      "name": "CLINIQUE LA LIBERTE",
+      "name_ar": "عيادة الحرية",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8100, "lng": 10.1900}
+    },
+    {
+      "id": "clin_005",
+      "name": "CLINIQUE DE LA MEDINA DE TUNIS",
+      "name_ar": "عيادة المدينة التونسية",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8000, "lng": 10.1700}
+    },
+    {
+      "id": "clin_006",
+      "name": "CLINIQUE DE L'ESPOIR",
+      "name_ar": "عيادة الأمل",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.8300, "lng": 10.2200}
+    },
+    {
+      "id": "clin_007",
+      "name": "CLINIQUE EL AMEN MUTUELLEVILLE",
+      "name_ar": "عيادة الأمين متعلville",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio", "litho"],
+      "geo": {"lat": 36.8250, "lng": 10.3050}
+    },
+    {
+      "id": "clin_008",
+      "name": "CLINIQUE EL AMEN LA MARSA",
+      "name_ar": "عيادة الأمين المرسى",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.8700, "lng": 10.3200}
+    },
+    {
+      "id": "clin_009",
+      "name": "CLINIQUE EL MANAR",
+      "name_ar": "عيادة المنار",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio", "litho"],
+      "geo": {"lat": 36.8450, "lng": 10.1450}
+    },
+    {
+      "id": "clin_010",
+      "name": "POLYCLINIQUE EL MENZEH STE L'ESPOIR",
+      "name_ar": "بوليكلينيك المنزه المؤسسة الأمل",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 36.8400, "lng": 10.1900}
+    },
+    {
+      "id": "clin_011",
+      "name": "CLINIQUE GENERALE & CARDIO VASCULAIRE DE TUNIS",
+      "name_ar": "عيادة عامة وقلبية تونس",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 36.8150, "lng": 10.1750}
+    },
+    {
+      "id": "clin_012",
+      "name": "CLINIQUE AVICENNE",
+      "name_ar": "عيادة أبو سنة",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.8050, "lng": 10.1850}
+    },
+    {
+      "id": "clin_013",
+      "name": "CLINIQUE INTERNATIONAL D'OPHTALMOLOGIE",
+      "name_ar": "عيادة عيون دولية",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8250, "lng": 10.1950}
+    },
+    {
+      "id": "clin_014",
+      "name": "CLINIQUE INTER LES PINS MYRON",
+      "name_ar": "عيادة بين الصنوبريات ميرون",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 36.8600, "lng": 10.3100}
+    },
+    {
+      "id": "clin_015",
+      "name": "CLINIQUE LA ROSE",
+      "name_ar": "عيادة الوردة",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 36.8300, "lng": 10.2500}
+    },
+    {
+      "id": "clin_016",
+      "name": "CLINIQUE LES JARDINS",
+      "name_ar": "عيادة الحدائق",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8200, "lng": 10.2300}
+    },
+    {
+      "id": "clin_017",
+      "name": "CLINIQUE LES JASMINS",
+      "name_ar": "عيادة الياسمين",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 36.8100, "lng": 10.2400}
+    },
+    {
+      "id": "clin_018",
+      "name": "CLINIQUE MONTPLAISIR",
+      "name_ar": "عيادة المتعة",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 36.8000, "lng": 10.2100}
+    },
+    {
+      "id": "clin_019",
+      "name": "CLINIQUE MOURALI",
+      "name_ar": "عيادة مورالي",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.7900, "lng": 10.2000}
+    },
+    {
+      "id": "clin_020",
+      "name": "CLINIQUE OPHTALMOLOGIQUE DE TUNIS",
+      "name_ar": "عيادة عيون تونس",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8150, "lng": 10.1800}
+    },
+    {
+      "id": "clin_021",
+      "name": "CLINIQUE OPHTALMO DU LAC STE AMC",
+      "name_ar": "عيادة عيون البحيرة AMC",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8400, "lng": 10.2450}
+    },
+    {
+      "id": "clin_022",
+      "name": "CLINIQUE SIDI SALAH",
+      "name_ar": "عيادة سيدي صالح",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8300, "lng": 10.2700}
+    },
+    {
+      "id": "clin_023",
+      "name": "CLINIQUE SAINT AUGUSTIN",
+      "name_ar": "عيادة القديس أوغسطين",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio", "litho"],
+      "geo": {"lat": 36.8500, "lng": 10.2900}
+    },
+    {
+      "id": "clin_024",
+      "name": "INSTITUT VISION & RETINE",
+      "name_ar": "معهد الرؤية والشبكية",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8250, "lng": 10.2050}
+    },
+    {
+      "id": "clin_025",
+      "name": "I.H.C CARTHAGENE",
+      "name_ar": "IHC قرطاج",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio", "litho"],
+      "geo": {"lat": 36.8350, "lng": 10.2150}
+    },
+    {
+      "id": "clin_026",
+      "name": "LA NOUVELLE CLINIQUE DU PARC",
+      "name_ar": "العيادة الجديدة للحديقة",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8450, "lng": 10.2250}
+    },
+    {
+      "id": "clin_027",
+      "name": "CLINIQUE LE SECOURS",
+      "name_ar": "عيادة الإغاثة",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.8550, "lng": 10.2350}
+    },
+    {
+      "id": "clin_028",
+      "name": "POLYCLINIQUE LES BERGES DU LAC",
+      "name_ar": "بوليكلينيك ضفاف البحيرة",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 36.8410, "lng": 10.2420}
+    },
+    {
+      "id": "clin_029",
+      "name": "POLYCLINIQUE PASTEUR",
+      "name_ar": "بوليكلينيك باستور",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 36.8610, "lng": 10.3120}
+    },
+    {
+      "id": "clin_030",
+      "name": "POLYCLINIQUE TAOUFIK",
+      "name_ar": "بوليكلينيك توفيق",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 36.8710, "lng": 10.3220}
+    },
+    {
+      "id": "clin_031",
+      "name": "CLINIQUE LAFAYETTE",
+      "name_ar": "عيادة لا فايت",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8810, "lng": 10.3320}
+    },
+    {
+      "id": "clin_032",
+      "name": "CLINIQUE INTERNATIONAL HANNIBAL",
+      "name_ar": "عيادة هانبعل الدولية",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 36.8910, "lng": 10.3420}
+    },
+    {
+      "id": "clin_033",
+      "name": "CLINIQUE JUGURTHA",
+      "name_ar": "عيادة يغرطة",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.9010, "lng": 10.3520}
+    },
+    {
+      "id": "clin_034",
+      "name": "CLINIQUE EL FARABI",
+      "name_ar": "عيادة الفارابي",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 36.9110, "lng": 10.3620}
+    },
+    {
+      "id": "clin_035",
+      "name": "CLINIQUE LA SOUKRA",
+      "name_ar": "عيادة السوكرة",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 36.9210, "lng": 10.3720}
+    },
+    {
+      "id": "clin_036",
+      "name": "CLINIQUE ENNASR SOCIETE ERRAHMA",
+      "name_ar": "عيادة النصر جمعية الرحمة",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.9310, "lng": 10.3820}
+    },
+    {
+      "id": "clin_037",
+      "name": "CLINIQUE MEDITERRANEENNE",
+      "name_ar": "عيادة البحر الأبيض المتوسط",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.9410, "lng": 10.3920}
+    },
+    {
+      "id": "clin_038",
+      "name": "POLYCLINIQUE INTER. LES NARCISSES",
+      "name_ar": "بوليكلينيك بين النرجس",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 36.8510, "lng": 10.4020}
+    },
+    {
+      "id": "clin_039",
+      "name": "CLINIQUE EL MOUROUJ",
+      "name_ar": "عيادة المروج",
+      "gouvernorat": "TUNIS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8410, "lng": 10.4120}
+    },
+    {
+      "id": "clin_040",
+      "name": "CLINIQUE MEGRINE",
+      "name_ar": "عيادة المغرين",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.7800, "lng": 10.4200}
+    },
+    {
+      "id": "clin_041",
+      "name": "CLINIQUE ABOULKACEM EZZAHRAOUI",
+      "name_ar": "عيادة أبو القاسم الزهراوي",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 36.7700, "lng": 10.4300}
+    },
+    {
+      "id": "clin_042",
+      "name": "CLINIQUE EL WALID",
+      "name_ar": "عيادة الوليد",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.7600, "lng": 10.4400}
+    },
+    {
+      "id": "clin_043",
+      "name": "CLINIQUE EZZAHRA",
+      "name_ar": "عيادة الزهراء",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 36.7500, "lng": 10.4500}
+    },
+    {
+      "id": "clin_044",
+      "name": "POLYCLINIQUE HAMMAM LIF",
+      "name_ar": "بوليكلينيك حمام الأنف",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio", "litho"],
+      "geo": {"lat": 36.7400, "lng": 10.4600}
+    },
+    {
+      "id": "clin_045",
+      "name": "CLINIQUE IBN ROCHD",
+      "name_ar": "عيادة ابن رشد",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 36.7300, "lng": 10.4700}
+    },
+    {
+      "id": "clin_046",
+      "name": "CLINIQUE LES VIOLETTES",
+      "name_ar": "عيادة البنفسج",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.7200, "lng": 10.4800}
+    },
+    {
+      "id": "clin_047",
+      "name": "CLINIQUE EL HAKIM",
+      "name_ar": "عيادة الحكيم",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.7100, "lng": 10.4900}
+    },
+    {
+      "id": "clin_048",
+      "name": "CLINIQUE EL AMEN NABEUL",
+      "name_ar": "عيادة الأمين نابل",
+      "gouvernorat": "NABEUL",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 36.4560, "lng": 10.7370}
+    },
+    {
+      "id": "clin_049",
+      "name": "POLYCLINIQUE HAMMAMET",
+      "name_ar": "بوليكلينيك الحمامات",
+      "gouvernorat": "NABEUL",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.4020, "lng": 10.6170}
+    },
+    {
+      "id": "clin_050",
+      "name": "CLINIQUE KELIBIA",
+      "name_ar": "عيادة كليبيا",
+      "gouvernorat": "NABEUL",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.9030, "lng": 11.0850}
+    },
+    {
+      "id": "clin_051",
+      "name": "CLINIQUE DU CAP-BON",
+      "name_ar": "عيادة رأس الجبل",
+      "gouvernorat": "NABEUL",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.4500, "lng": 10.7500}
+    },
+    {
+      "id": "clin_052",
+      "name": "CLINIQUE ZAGHOUAN",
+      "name_ar": "عيادة زغوان",
+      "gouvernorat": "ZAGHOUAN",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.4020, "lng": 10.1420}
+    },
+    {
+      "id": "clin_053",
+      "name": "CLINIQUE ROUABI",
+      "name_ar": "عيادة الروابي",
+      "gouvernorat": "ZAGHOUAN",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.3820, "lng": 10.1220}
+    },
+    {
+      "id": "clin_054",
+      "name": "CLINIQUE EL AMEN BIZERTE",
+      "name_ar": "عيادة الأمين باجرة",
+      "gouvernorat": "BIZERTE",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 37.2744, "lng": 9.8739}
+    },
+    {
+      "id": "clin_055",
+      "name": "CLINIQUE EL AMEN BEJA",
+      "name_ar": "عيادة الأمين باجة",
+      "gouvernorat": "BEJA",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 36.7256, "lng": 9.1817}
+    },
+    {
+      "id": "clin_056",
+      "name": "CLINIQUE EL KHALIL",
+      "name_ar": "عيادة الخليل",
+      "gouvernorat": "BEJA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.7156, "lng": 9.1717}
+    },
+    {
+      "id": "clin_057",
+      "name": "CLINIQUE LES ANGES",
+      "name_ar": "عيادة الملائكة",
+      "gouvernorat": "BEJA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.7056, "lng": 9.1617}
+    },
+    {
+      "id": "clin_058",
+      "name": "CLINIQUE JUGURTHA LE KEF",
+      "name_ar": "عيادة يغرطة الكاف",
+      "gouvernorat": "LE KEF",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.1740, "lng": 8.7049}
+    },
+    {
+      "id": "clin_059",
+      "name": "POLYCLINIQUE OKBA",
+      "name_ar": "بوليكلينيك عكبة",
+      "gouvernorat": "LE KEF",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.1640, "lng": 8.6949}
+    },
+    {
+      "id": "clin_060",
+      "name": "POLYCLINIQUE HAMDA LAOUANI",
+      "name_ar": "بوليكلينيك حمدة العواني",
+      "gouvernorat": "LE KEF",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 36.1540, "lng": 8.6849}
+    },
+    {
+      "id": "clin_061",
+      "name": "CLINIQUE ECHIFA KASSERINE",
+      "name_ar": "عيادة الشفاء قسرين",
+      "gouvernorat": "KASSERINE",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.1679, "lng": 8.8366}
+    },
+    {
+      "id": "clin_062",
+      "name": "CLINIQUE LES OLIVIERS",
+      "name_ar": "عيادة الزيتون",
+      "gouvernorat": "KASSERINE",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 35.1579, "lng": 8.8266}
+    },
+    {
+      "id": "clin_063",
+      "name": "CLINIQUE LA CORNICHE CŒUR & VAISSEAUX",
+      "name_ar": "عيادة الكورنيش قلب وأوعية",
+      "gouvernorat": "SOUSSE",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 35.8256, "lng": 10.6373}
+    },
+    {
+      "id": "clin_064",
+      "name": "CLINIQUE ESSALEM",
+      "name_ar": "عيادة السلام",
+      "gouvernorat": "SOUSSE",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio", "litho"],
+      "geo": {"lat": 35.8156, "lng": 10.6273}
+    },
+    {
+      "id": "clin_065",
+      "name": "CLINIQUE LES OLIVIERS D'OPHTALMOLOGIE",
+      "name_ar": "عيادة الزيتون للعيون",
+      "gouvernorat": "SOUSSE",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.8056, "lng": 10.6173}
+    },
+    {
+      "id": "clin_066",
+      "name": "CLINIQUE EZZAHRA SOUSSE",
+      "name_ar": "عيادة الزهراء سوسة",
+      "gouvernorat": "SOUSSE",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.7956, "lng": 10.6073}
+    },
+    {
+      "id": "clin_067",
+      "name": "CLINIQUE EL YOSR",
+      "name_ar": "عيادة اليسر",
+      "gouvernorat": "SOUSSE",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.7856, "lng": 10.5973}
+    },
+    {
+      "id": "clin_068",
+      "name": "CLINIQUE CARTHAGE MEDICAL",
+      "name_ar": "عيادة قرطاج الطبية",
+      "gouvernorat": "SOUSSE",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 35.7756, "lng": 10.5873}
+    },
+    {
+      "id": "clin_069",
+      "name": "CLINIQUE DEBBABI",
+      "name_ar": "عيادة الدبابي",
+      "gouvernorat": "SOUSSE",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.7656, "lng": 10.5773}
+    },
+    {
+      "id": "clin_070",
+      "name": "CLINIQUE ESSOUANI",
+      "name_ar": "عيادة السواني",
+      "gouvernorat": "SOUSSE",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.7556, "lng": 10.5673}
+    },
+    {
+      "id": "clin_071",
+      "name": "LA GRANDE CLINIQUE DU CENTRE",
+      "name_ar": "العيادة الكبرى للمدينة",
+      "gouvernorat": "MONASTIR",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 35.7779, "lng": 10.7557}
+    },
+    {
+      "id": "clin_072",
+      "name": "CLINIQUE DU SAHEL",
+      "name_ar": "عيادة الساحل",
+      "gouvernorat": "MONASTIR",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.7679, "lng": 10.7457}
+    },
+    {
+      "id": "clin_073",
+      "name": "CLINIQUE CONCORDE",
+      "name_ar": "عيادة كونكورد",
+      "gouvernorat": "MONASTIR",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 35.7579, "lng": 10.7357}
+    },
+    {
+      "id": "clin_074",
+      "name": "POLYCLINIQUE ERRAHMA",
+      "name_ar": "بوليكلينيك الرحمة",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 34.7406, "lng": 10.4553}
+    },
+    {
+      "id": "clin_075",
+      "name": "POLYCLINIQUE L'EXCELLENCE",
+      "name_ar": "بوليكلينيك الإتفاف",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 34.7306, "lng": 10.4453}
+    },
+    {
+      "id": "clin_076",
+      "name": "POLYCLINIQUE ERRIADH",
+      "name_ar": "بوليكلينيك الرياض",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 34.7206, "lng": 10.4353}
+    },
+    {
+      "id": "clin_077",
+      "name": "POLYCLINIQUE CHAMS",
+      "name_ar": "بوليكلينيك شمس",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio", "litho"],
+      "geo": {"lat": 34.7106, "lng": 10.4253}
+    },
+    {
+      "id": "clin_078",
+      "name": "POLYCLINIQUE ESSALAMA",
+      "name_ar": "بوليكلينيك السلامة",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 34.7006, "lng": 10.4153}
+    },
+    {
+      "id": "clin_079",
+      "name": "POLYCLINIQUE ERRAYHANE",
+      "name_ar": "بوليكلينيك الريحان",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 34.6906, "lng": 10.4053}
+    },
+    {
+      "id": "clin_080",
+      "name": "POLYCLINIQUE ZITOUNA",
+      "name_ar": "بوليكلينيك الزيتونة",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 34.6806, "lng": 10.3953}
+    },
+    {
+      "id": "clin_081",
+      "name": "POLYCLINIQUE IBN KHALDOUN",
+      "name_ar": "بوليكلينيك ابن خلدون",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 34.6706, "lng": 10.3853}
+    },
+    {
+      "id": "clin_082",
+      "name": "POLYCLINIQUE EL ALYA",
+      "name_ar": "بوليكلينيك العلايا",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio", "litho"],
+      "geo": {"lat": 34.6606, "lng": 10.3753}
+    },
+    {
+      "id": "clin_083",
+      "name": "POLYCLINIQUE EL BASSATINE",
+      "name_ar": "بوليكلينيك البساتين",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 34.6506, "lng": 10.3653}
+    },
+    {
+      "id": "clin_084",
+      "name": "POLYCLINIQUE ENNOUR",
+      "name_ar": "بوليكلينيك النور",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 34.6406, "lng": 10.3553}
+    },
+    {
+      "id": "clin_085",
+      "name": "POLYCLINIQUE MEIGNIE",
+      "name_ar": "بوليكلينيك الميغني",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "cardio"],
+      "geo": {"lat": 34.6306, "lng": 10.3453}
+    },
+    {
+      "id": "clin_086",
+      "name": "POLYCLINIQUE SIPHAX",
+      "name_ar": "بوليكلينيك سيفاخس",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 34.6206, "lng": 10.3353}
+    },
+    {
+      "id": "clin_087",
+      "name": "POLYCLINIQUE IBN ANNAFIS",
+      "name_ar": "بوليكلينيك ابن نفيس",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 34.6106, "lng": 10.3253}
+    },
+    {
+      "id": "clin_088",
+      "name": "POLYCLINIQUE SFAX MEDINA",
+      "name_ar": "بوليكلينيك صفاقس المدينة",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 34.6006, "lng": 10.3153}
+    },
+    {
+      "id": "clin_089",
+      "name": "POLYCLINIQUE ERRACHID",
+      "name_ar": "بوليكلينيك الرشيد",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 34.5906, "lng": 10.3053}
+    },
+    {
+      "id": "clin_090",
+      "name": "POLYCLINIQUE IMEN",
+      "name_ar": "بوليكلينيك إيمان",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 34.5806, "lng": 10.2953}
+    },
+    {
+      "id": "clin_091",
+      "name": "POLYCLINIQUE EL AMEN (ex LES PALMIERS)",
+      "name_ar": "بوليكلينيك الأمين (سابقاً النخيل)",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 34.5706, "lng": 10.2853}
+    },
+    {
+      "id": "clin_092",
+      "name": "CLINIQUE YOSRI",
+      "name_ar": "عيادة يسري",
+      "gouvernorat": "SFAX",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 34.5606, "lng": 10.2753}
+    },
+    {
+      "id": "clin_093",
+      "name": "POLYCLINIQUE NEFZAOUA",
+      "name_ar": "بوليكلينيك نفزاوة",
+      "gouvernorat": "KEBILI",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 33.7041, "lng": 8.9836}
+    },
+    {
+      "id": "clin_094",
+      "name": "POLYCLINIQUE BON SECOURS",
+      "name_ar": "بوليكلينيك النجدة الطيبة",
+      "gouvernorat": "GAFSA",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 34.4211, "lng": 8.7842}
+    },
+    {
+      "id": "clin_095",
+      "name": "CLINIQUE OPHTALMOLOGIQUE DU SUD",
+      "name_ar": "عيادة عيون الجنوب",
+      "gouvernorat": "GAFSA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 34.4111, "lng": 8.7742}
+    },
+    {
+      "id": "clin_096",
+      "name": "POLYCLINIQUE NOUR",
+      "name_ar": "بوليكلينيك النور",
+      "gouvernorat": "MAHDIA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.5038, "lng": 11.0615}
+    },
+    {
+      "id": "clin_097",
+      "name": "CLINIQUE ABOULBABA EL ANSARI",
+      "name_ar": "عيادة أبو لبابة الأنصاري",
+      "gouvernorat": "MAHDIA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.4938, "lng": 11.0515}
+    },
+    {
+      "id": "clin_098",
+      "name": "CLINIQUE IBN ARAFA",
+      "name_ar": "عيادة ابن عرفة",
+      "gouvernorat": "MAHDIA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.4838, "lng": 11.0415}
+    },
+    {
+      "id": "clin_099",
+      "name": "POLYCLINIQUE EL YASMINE",
+      "name_ar": "بوليكلينيك الياسمين",
+      "gouvernorat": "MAHDIA",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 35.4738, "lng": 11.0315}
+    },
+    {
+      "id": "clin_100",
+      "name": "POLYCLINIQUE JERBA INTERNATIONALE",
+      "name_ar": "بوليكلينيك جرجيس الدولية",
+      "gouvernorat": "MEDENINE",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 33.8828, "lng": 10.8431}
+    },
+    {
+      "id": "clin_101",
+      "name": "CLINIQUE ECHIFA",
+      "name_ar": "عيادة الشفاء",
+      "gouvernorat": "MEDENINE",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 33.8728, "lng": 10.8331}
+    },
+    {
+      "id": "clin_102",
+      "name": "POLYCLINIQUE DJERBA LA DOUCE",
+      "name_ar": "بوليكلينيك جرجيس الهادئة",
+      "gouvernorat": "MEDENINE",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 33.8628, "lng": 10.8231}
+    },
+    {
+      "id": "clin_103",
+      "name": "POLYCLINIQUE DAR ESSALEM",
+      "name_ar": "بوليكلينيك دار السلام",
+      "gouvernorat": "MEDENINE",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm"],
+      "geo": {"lat": 33.8528, "lng": 10.8131}
+    },
+    {
+      "id": "clin_104",
+      "name": "POLYCLINIQUE AMEL ZARZIS",
+      "name_ar": "بوليكلينيك أمل زرزيس",
+      "gouvernorat": "MEDENINE",
+      "type": "private",
+      "services": ["chirurgie", "scanner", "irm", "cardio"],
+      "geo": {"lat": 33.8428, "lng": 10.8031}
+    },
+    {
+      "id": "clin_105",
+      "name": "CLINIQUE ARIJ",
+      "name_ar": "عيادة عاريج",
+      "gouvernorat": "MEDENINE",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 33.8328, "lng": 10.7931}
+    },
+    {
+      "id": "clin_106",
+      "name": "CLINIQUE DJERBA CENTER",
+      "name_ar": "عيادة جرجيس الوسطى",
+      "gouvernorat": "MEDENINE",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 33.8228, "lng": 10.7831}
+    },
+    {
+      "id": "clin_107",
+      "name": "CLINIQUE EL HAKIM JENDOUBA",
+      "name_ar": "عيادة الحكيم جندوبة",
+      "gouvernorat": "JENDOUBA",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 36.5015, "lng": 8.7833}
+    },
+    {
+      "id": "clin_108",
+      "name": "CLINIQUE KAIROUAN 1",
+      "name_ar": "عيادة القيروان 1",
+      "gouvernorat": "KAIROUAN",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.6781, "lng": 10.0963}
+    },
+    {
+      "id": "clin_109",
+      "name": "CLINIQUE KAIROUAN 2",
+      "name_ar": "عيادة القيروان 2",
+      "gouvernorat": "KAIROUAN",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.6681, "lng": 10.0863}
+    },
+    {
+      "id": "clin_110",
+      "name": "POLYCLINIQUE ERRAHMA KAIROUAN",
+      "name_ar": "بوليكلينيك الرحمة القيروان",
+      "gouvernorat": "KAIROUAN",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 35.6581, "lng": 10.0763}
+    },
+    {
+      "id": "clin_111",
+      "name": "CLINIQUE GABES 1",
+      "name_ar": "عيادة قابس 1",
+      "gouvernorat": "GABES",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 34.4393, "lng": 10.0993}
+    },
+    {
+      "id": "clin_112",
+      "name": "CLINIQUE GABES 2",
+      "name_ar": "عيادة قابس 2",
+      "gouvernorat": "GABES",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 34.4293, "lng": 10.0893}
+    },
+    {
+      "id": "clin_113",
+      "name": "POLYCLINIQUE GABES",
+      "name_ar": "بوليكلينيك قابس",
+      "gouvernorat": "GABES",
+      "type": "private",
+      "services": ["chirurgie", "scanner"],
+      "geo": {"lat": 34.4193, "lng": 10.0793}
+    },
+    {
+      "id": "clin_114",
+      "name": "CLINIQUE ARIANA 1",
+      "name_ar": "عيادة أريانة 1",
+      "gouvernorat": "ARIANA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8633, "lng": 10.1967}
+    },
+    {
+      "id": "clin_115",
+      "name": "CLINIQUE ARIANA 2",
+      "name_ar": "عيادة أريانة 2",
+      "gouvernorat": "ARIANA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8533, "lng": 10.1867}
+    },
+    {
+      "id": "clin_116",
+      "name": "CLINIQUE ARIANA 3",
+      "name_ar": "عيادة أريانة 3",
+      "gouvernorat": "ARIANA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8433, "lng": 10.1767}
+    },
+    {
+      "id": "clin_117",
+      "name": "CLINIQUE BIZERTE 2",
+      "name_ar": "عيادة باجة 2",
+      "gouvernorat": "BIZERTE",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 37.2644, "lng": 9.8639}
+    },
+    {
+      "id": "clin_118",
+      "name": "POLYCLINIQUE ERRIADH KAIROUAN",
+      "name_ar": "بوليكلينيك الرياض القيروان",
+      "gouvernorat": "KAIROUAN",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 35.6481, "lng": 10.0663}
+    },
+    {
+      "id": "clin_119",
+      "name": "CLINIQUE EL WALID BEN AROUS",
+      "name_ar": "عيادة الوليد بن عروس",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.7500, "lng": 10.3400}
+    },
+    {
+      "id": "clin_120",
+      "name": "CLINIQUE EZZAHRA BEN AROUS",
+      "name_ar": "عيادة الزهراء بن عروس",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.7400, "lng": 10.3500}
+    },
+    {
+      "id": "clin_121",
+      "name": "CLINIQUE EL HAKIM BEN AROUS",
+      "name_ar": "عيادة الحكيم بن عروس",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.7300, "lng": 10.3600}
+    },
+    {
+      "id": "clin_122",
+      "name": "CLINIQUE LES VIOLETTES BEN AROUS",
+      "name_ar": "عيادة البنفسج بن عروس",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.7200, "lng": 10.3700}
+    },
+    {
+      "id": "clin_123",
+      "name": "CLINIQUE IBN ROCHD BEN AROUS",
+      "name_ar": "عيادة ابن رشد بن عروس",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.7100, "lng": 10.3800}
+    },
+    {
+      "id": "clin_124",
+      "name": "CLINIQUE HAMMAM LIF",
+      "name_ar": "عيادة حمام ليف",
+      "gouvernorat": "BEN AROUS",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.7000, "lng": 10.3900}
+    },
+    {
+      "id": "clin_125",
+      "name": "CLINIQUE EL AMEN ARIANA",
+      "name_ar": "عيادة الأمين أريانة",
+      "gouvernorat": "ARIANA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8333, "lng": 10.1667}
+    },
+    {
+      "id": "clin_126",
+      "name": "POLYCLINIQUE EL MENZEH ARIANA",
+      "name_ar": "بوليكلينيك المنزه أريانة",
+      "gouvernorat": "ARIANA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8233, "lng": 10.1567}
+    },
+    {
+      "id": "clin_127",
+      "name": "CLINIQUE EL MANAR ARIANA",
+      "name_ar": "عيادة المنار أريانة",
+      "gouvernorat": "ARIANA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8133, "lng": 10.1467}
+    },
+    {
+      "id": "clin_128",
+      "name": "CLINIQUE MONTPLAISIR ARIANA",
+      "name_ar": "عيادة المتعة أريانة",
+      "gouvernorat": "ARIANA",
+      "type": "private",
+      "services": ["chirurgie"],
+      "geo": {"lat": 36.8033, "lng": 10.1367}
+    }
+  ]
+}

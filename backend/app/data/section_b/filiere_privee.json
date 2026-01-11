@@ -1,0 +1,120 @@
+{
+  "id": "private",
+  "name": "Filière Privée",
+  "name_ar": "المسلك الخاص",
+  "tagline": "Parcours de soins coordonné dans le secteur privé",
+
+  "overview": {
+    "short_description": "La filière privée permet à l’assuré d’accéder au secteur privé tout en bénéficiant du tiers payant, à condition de respecter un parcours de soins coordonné autour d’un médecin de famille."
+  },
+
+  "best_for": {
+    "profiles": [
+      "Vous souhaitez consulter dans le secteur privé",
+      "Vous voulez un suivi médical coordonné",
+      "Vous préférez limiter l’avance des frais",
+      "Vous acceptez de respecter un parcours de soins"
+    ],
+    "icon": "👨‍⚕️"
+  },
+
+  "scope_of_care": {
+    "description": "La filière privée couvre la majorité des soins médicaux fournis par des prestataires privés conventionnés avec la CNAM.",
+    "included_services": [
+      "Consultations médicales",
+      "Actes médicaux",
+      "Examens et analyses",
+      "Hospitalisations",
+      "Médicaments",
+      "Prise en charge APCI"
+    ]
+  },
+
+  "how_it_works": {
+    "simple_explanation": "L’assuré choisit un médecin de famille qui devient son point d’entrée principal dans le système de soins. Toute consultation spécialisée passe par son orientation, sauf exceptions prévues.",
+    "key_principle": "Respect obligatoire du parcours de soins coordonné.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Choisir un médecin de famille",
+        "description": "L’assuré désigne un médecin généraliste conventionné comme médecin de famille."
+      },
+      {
+        "step": 2,
+        "title": "Consulter le médecin de famille",
+        "description": "Toute nouvelle situation médicale commence par une consultation chez le médecin de famille."
+      },
+      {
+        "step": 3,
+        "title": "Orientation si nécessaire",
+        "description": "Le médecin de famille oriente l’assuré vers un spécialiste lorsque l’état de santé le nécessite."
+      },
+      {
+        "step": 4,
+        "title": "Paiement simplifié",
+        "description": "La CNAM règle directement le prestataire. L’assuré paie uniquement sa part."
+      }
+    ]
+  },
+
+  "direct_access_exceptions": {
+    "title": "Accès direct sans médecin de famille",
+    "description": "Certaines spécialités peuvent être consultées directement sans orientation préalable.",
+    "specialties": [
+      "Ophtalmologie",
+      "Pédiatrie",
+      "Gynécologie",
+      "Soins dentaires",
+      "APCI avec médecin traitant désigné"
+    ]
+  },
+
+  "payment_method": {
+    "type": "Tiers payant",
+    "explanation": "Dans la filière privée, la CNAM paie directement le prestataire conventionné. L’assuré ne règle que le ticket modérateur."
+  },
+
+  "advantages": [
+    "Accès au secteur privé",
+    "Suivi médical coordonné",
+    "Limitation de l’avance des frais",
+    "Paiement direct par la CNAM",
+    "Accès direct à certaines spécialités"
+  ],
+
+  "limitations": [
+    "Respect obligatoire du parcours de soins",
+    "Choix limité à un seul médecin de famille",
+    "Risque de refus de prise en charge en cas de non-respect du parcours"
+  ],
+
+  "when_to_choose": [
+    "Si vous souhaitez consulter dans le privé sans avancer la totalité des frais",
+    "Si vous acceptez un suivi médical encadré",
+    "Si vous recherchez un compromis entre liberté et coût"
+  ],
+
+  "faqs": [
+    {
+      "question": "Puis-je changer de médecin de famille ?",
+      "answer": "Oui, le changement est possible sous certaines conditions."
+    },
+    {
+      "question": "Que se passe-t-il en cas d’urgence ?",
+      "answer": "En situation d’urgence, l’accès direct aux services d’urgence est autorisé."
+    }
+  ],
+
+  "next_actions": [
+    {
+      "title": "Choisir un médecin de famille",
+      "link": "/public/documents/medecin-famille",
+      "icon": "📄"
+    },
+    {
+      "title": "Comparer avec les autres filières",
+      "link": "/public/filieres",
+      "icon": "⚖️"
+    }
+  ]
+}

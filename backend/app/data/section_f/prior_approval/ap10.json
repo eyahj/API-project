@@ -1,0 +1,19 @@
+{
+  "id": "ap10",
+  "code": "AP10",
+  "name": "Demande de prise en charge d'acte de greffe",
+  "category": "prior_approval",
+  "icon": "🌱",
+  "when_to_use": "Document pour Demande de prise en charge d'acte de greffe",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/ap10_greffe.pdf"
+  }
+}

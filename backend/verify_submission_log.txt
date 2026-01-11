@@ -1,0 +1,17 @@
+
+--- 1. Registering User ---
+
+--- 2. Logging In ---
+
+--- 3. Checking Plafond ---
+Available: 600.0
+
+--- 4. Creating Submission (Cost: 50) ---
+✅ Submission Created
+
+--- 5. Checking Pending Plafond ---
+New Available: 560.0
+✅ Plafond Pending Updated correctly
+
+--- 6. Uploading Document ---
+✅ Document Uploaded

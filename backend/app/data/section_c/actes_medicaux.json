@@ -1,0 +1,1613 @@
+{
+  "cnam_tunisie": {
+    "repertoire_actes": {
+      "version": "RBactes",
+      "date_extraction": "2026-01-05",
+      "total_actes": "2000+",
+      "source": "RBactes.pdf - CNAM Tunisie",
+      "categories": {
+        "actes_medicaux": {
+          "titre_I": {
+            "nom": "ACTES DE TRAITEMENT DES LESIONS DE L'APPAREIL LOCOMOTEUR",
+            "chapitres": {
+              "fractures": [
+                {
+                  "code": "MAB010010",
+                  "description": "Traitement orthopédique fracture fermée simple - Clavicule, main, cheville, pied",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAB010020",
+                  "description": "Traitement orthopédique fracture fermée simple - Epaule, bras, coude, avant-bras, poignet, genou, jambe",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAB010030",
+                  "description": "Traitement orthopédique fracture fermée simple - Rachis, hanche, cuisse",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAB020010",
+                  "description": "Réduction fracture fermée - Main, styloïdes radiale ou cubitale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAB020020",
+                  "description": "Réduction fracture fermée - Un os de l'avant-bras",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAB020030",
+                  "description": "Réduction fracture fermée - Deux os de l'avant-bras",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAB020130",
+                  "description": "Réduction fracture fermée - Fémur",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAB030010",
+                  "description": "Traitement sanglant fracture fermée - Une phalange ou un métacarpien",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAB030050",
+                  "description": "Traitement sanglant fracture fermée - Os du carpe, ou un os de l'avant-bras",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAB040010",
+                  "description": "Parage + traitement orthopédique fracture ouverte (+20%)",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAB050010",
+                  "description": "Traitement pseudarthrose ou cal vicieux avec ostéotomie (+50%)",
+                  "prise_en_charge": "Accord Préalable"
+                }
+              ],
+              "luxations": [
+                {
+                  "code": "MAC010010",
+                  "description": "Réduction luxation récente non sanglante - Main, poignet, coude, épaule, pied, cheville, genou",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAC010020",
+                  "description": "Réduction luxation récente non sanglante - Hanche",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAC020010",
+                  "description": "Réduction luxation récente sanglante - Doigts autres que le pouce",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAC020050",
+                  "description": "Réduction luxation récente sanglante - Coude, épaule, rotule, genou",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAC040010",
+                  "description": "Traitement luxation récidivante - Epaule",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "os_muscles_tendons": [
+                {
+                  "code": "MAD010010",
+                  "description": "Ponction biopsie osseuse",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAD010040",
+                  "description": "Ablation matériel ostéosynthèse - Bassin, hanche, fémur, rachis",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAD010090",
+                  "description": "Ostéotomie sans rétablissement continuité",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAD010150",
+                  "description": "Amputation/désarticulation main à épaule incluse",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAD020010",
+                  "description": "Injection intramusculaire",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAD020110",
+                  "description": "Réparation primitive lésion tendineuse - Un seul tendon",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAD030010",
+                  "description": "Ponction articulaire - Toutes articulations sauf hanche",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAD030050",
+                  "description": "Arthroscopie thérapeutique - Instabilité épaule",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAD030090",
+                  "description": "Arthroscopie thérapeutique - Reconstruction ligament croisé",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAD030390",
+                  "description": "Arthroplastie avec prothèse - Hanche",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "main": [
+                {
+                  "code": "MAE010020",
+                  "description": "Ablation d'un ongle",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAE010070",
+                  "description": "Suture primitive tendon extenseur - Un doigt",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAE010100",
+                  "description": "Suture primitive tendon fléchisseur - Un doigt",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAE010380",
+                  "description": "Amputation/désarticulation phalange ou doigt",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAE010400",
+                  "description": "Aponévrotomie simple maladie de Dupuytren",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "membre_inferieur": [
+                {
+                  "code": "MAF010010",
+                  "description": "Amputation/désarticulation cheville à hanche",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAF010120",
+                  "description": "Méniscectomie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAF010160",
+                  "description": "Réduction chirurgicale luxation congénitale hanche",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAF010210",
+                  "description": "Pansement ulcère jambe (max 2/semaine)",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAF010280",
+                  "description": "Prothèse totale genou",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAF020010",
+                  "description": "Cure radicale ongle incarné ou ablation ongle",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAF020210",
+                  "description": "Cure hallux valgus technique SCARF",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MAF020340",
+                  "description": "Ablation névrome de Morton",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ]
+            }
+          },
+          "titre_II": {
+            "nom": "ACTES PORTANT SUR LES TISSUS EN GENERAL",
+            "chapitres": {
+              "peau_tissus": [
+                {
+                  "code": "MBB000010",
+                  "description": "Injection sous-cutanée, intradermique",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBB010010",
+                  "description": "Inventaire allergologique tests scarification (max 3 séances)",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MBB020010",
+                  "description": "Implantation pastilles hormones sous peau",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MBB020030",
+                  "description": "Ablation/destruction petites tumeurs épidermiques par séance",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBB020090",
+                  "description": "Destruction verrues plantaires unique par séance",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBB020130",
+                  "description": "Destruction végétations vénériennes première séance",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBB020210",
+                  "description": "Ablation/destruction tumeur cutanée bénigne ≤4cm²",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBB020220",
+                  "description": "Ablation/destruction tumeur cutanée bénigne >4cm²",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBB020240",
+                  "description": "Ablation/destruction naevus pigmentaire ou tumeur maligne <4cm²",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBB020270",
+                  "description": "Prélèvement peau/muqueuse pour examen histologique",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBB020490",
+                  "description": "Greffe peau totale <10cm²",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MBB030050",
+                  "description": "Nettoyage/pansement brûlure <10cm²",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBB030100",
+                  "description": "Extraction corps étrangers profonds parties molles",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "vaisseaux": [
+                {
+                  "code": "MBC010010",
+                  "description": "Injection intra-veineuse",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBC010040",
+                  "description": "Ponction artérielle percutanée",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBC010090",
+                  "description": "Transfusion sang ou éléments figurés",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBC010110",
+                  "description": "Exanguino-transfusion (min 4 litres adulte)",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBC020010",
+                  "description": "Abord vaisseaux principaux membres pour ligature/suture",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBC020040",
+                  "description": "Rétablissement continuité artérielle/veineuse - Membres",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MBC030020",
+                  "description": "Chimiothérapie - Perfusion courte (<6h)",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MBC040020",
+                  "description": "Exérèse ganglion ou adénopathie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBC040070",
+                  "description": "Curage ganglionnaire inguinal/axillaire - Unilatéral",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "nerfs": [
+                {
+                  "code": "MBD010010",
+                  "description": "Infiltration ganglion de Gasser",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBD010060",
+                  "description": "Suture nerveuse primitive",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBD010110",
+                  "description": "Traitement syndrome canal carpien",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MBD010130",
+                  "description": "Sympathectomie dorso-lombaire",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ]
+            }
+          },
+          "titre_III": {
+            "nom": "ACTES PORTANT SUR LA TETE",
+            "chapitres": {
+              "crane_encephale": [
+                {
+                  "code": "MCB010010",
+                  "description": "Ponction lombaire avec/sans injection",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCB010020",
+                  "description": "EEG standard",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCB010050",
+                  "description": "EEG vidéo",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MCB010090",
+                  "description": "Electromyogramme par oscilloscope",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCB010170",
+                  "description": "Potentiels évoqués visuels",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCB010340",
+                  "description": "Polysomnographie nuit complète",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MCB030040",
+                  "description": "Exérèse lésion intra-parenchymateuse hémisphères",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCB030080",
+                  "description": "Exérèse lésion hypophysaire intrasellaire",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCB030190",
+                  "description": "Exérèse tumeur angle ponto-cérébelleux",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCB030240",
+                  "description": "Exclusion anévrisme artériel supra-tentoriel",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCB030390",
+                  "description": "Evacuation hématome extra-durai",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCB030460",
+                  "description": "Dérivation ventriculo-atriale ou péritonéale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "orbite_oeil": [
+                {
+                  "code": "MCC010020",
+                  "description": "Angiographie rétinienne fluorescéinique",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC010040",
+                  "description": "Campimétrie/périmétrie sans mesure seuils",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC010110",
+                  "description": "Electrorétinographie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC010160",
+                  "description": "Biomicroscopie fond d'œil avec verre contact",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC010210",
+                  "description": "Echographie oculaire et orbitaire",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC020010",
+                  "description": "Réfection palpébrale simple",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC020070",
+                  "description": "Traitement entropion/ectropion",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC020210",
+                  "description": "Enucléation",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC030050",
+                  "description": "Dacryocystorhinostomie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC040160",
+                  "description": "Greffe de la cornée",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MCC050010",
+                  "description": "Traitement décollement rétine limité à un quadrant",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC070080",
+                  "description": "Extraction extracapsulaire avec implantation",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC090030",
+                  "description": "Intervention fistulisante glaucome",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCC100010",
+                  "description": "Chirurgie du strabisme",
+                  "prise_en_charge": "Accord Préalable"
+                }
+              ],
+              "oreille": [
+                {
+                  "code": "MCD010010",
+                  "description": "Examen audiométrique tonal ou vocal",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCD010020",
+                  "description": "Impédancemétrie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCD020010",
+                  "description": "Ablation bouchon cérumen uni/bilatéral",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCD030010",
+                  "description": "Paracentèse du tympan unilatérale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCD030040",
+                  "description": "Drainage permanent transtympanique otite séreuse",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCD030060",
+                  "description": "Mastoidectomie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCD030090",
+                  "description": "Myringoplastie simple",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCD030100",
+                  "description": "Chirurgie de l'otosporogiose",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MCD030150",
+                  "description": "Implant cochléaire",
+                  "prise_en_charge": "Accord Préalable"
+                }
+              ],
+              "face": [
+                {
+                  "code": "MCE010050",
+                  "description": "Réduction fracture récente nez avec/sans appareillage",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCE010060",
+                  "description": "Rhinoplastie post-traumatique avec traitement cloison",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MCE010110",
+                  "description": "Hémostase nasale pour épistaxis",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCE010120",
+                  "description": "Turbinectomie unilatérale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCE020010",
+                  "description": "Ponction isolée sinus maxillaire",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCE030010",
+                  "description": "Méatotomie moyenne unilatérale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCE040030",
+                  "description": "Traitement paralysie faciale par réparation plastique",
+                  "prise_en_charge": "Accord Préalable"
+                }
+              ],
+              "bouche_pharynx": [
+                {
+                  "code": "MCF010030",
+                  "description": "Traitement bec de lièvre unilatéral simple",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCF010050",
+                  "description": "Traitement division vélopalatine",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCF020020",
+                  "description": "Excision et suture bride fibreuse ou frein hypertrophié",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCF040020",
+                  "description": "Amygdalectomie par dissection",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCF050020",
+                  "description": "Ablation calcul salivaire antérieur par incision muqueuse",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCF050070",
+                  "description": "Parotidectomie exofaciale avec dissection nerf facial",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCF060030",
+                  "description": "Exérèse tumeur bénigne bouche",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCF060090",
+                  "description": "Résection tumeur maligne oro-pharynx sans curage",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "maxillaires": [
+                {
+                  "code": "MCG010030",
+                  "description": "Traitement orthopédique fracture maxillaires avec déplacement",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCG010040",
+                  "description": "Traitement sanglant par ostéosynthèse fracture maxillaire",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCG010070",
+                  "description": "Réduction sanglante et ostéosynthèse fracture zygoma",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCG030060",
+                  "description": "Ostéotomie totale prognatie/rétrognatie supérieure",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MCG030080",
+                  "description": "Ostéotomie bilatérale prognatie/rétrognatie inférieure voie endo-buccale",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MCG040010",
+                  "description": "Traitement orthopédique luxation mandibule récente",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCG040070",
+                  "description": "Traitement ankylose temporo-mandibulaire unilatérale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MCG050010",
+                  "description": "Cranioplastie",
+                  "prise_en_charge": "Accord Préalable"
+                }
+              ]
+            }
+          },
+          "titre_IV": {
+            "nom": "ACTES PORTANT SUR LE COU",
+            "chapitres": {
+              "larynx": [
+                {
+                  "code": "MDC000020",
+                  "description": "Laryngoscopie directe en suspension avec biopsie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDC000040",
+                  "description": "Nasofibrolaryngoscopie aux optiques",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDC000110",
+                  "description": "Extraction corps étranger hypopharynx/larynx",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDC000150",
+                  "description": "Laryngectomie partielle (CHEP, CHP, Tucker)",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDC000160",
+                  "description": "Laryngectomie totale ou sus-glottique",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "corps_thyroide": [
+                {
+                  "code": "MDD000010",
+                  "description": "Hémithyroidectomie partielle",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDD000020",
+                  "description": "Hémithyroidectomie totale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDD000030",
+                  "description": "Thyroidectomie totale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDD000040",
+                  "description": "Thyroidectomie totale avec évidement ganglionnaire",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDD000060",
+                  "description": "Cytoponction thyroïdienne",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "trachee_oesophage": [
+                {
+                  "code": "MDE000010",
+                  "description": "Sclérose varices oesophagiennes",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDE000030",
+                  "description": "Dilatation oesophagienne (max 4 séances/6mois)",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDE000050",
+                  "description": "Diverticulectomie cervicale ou thoracique",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDE000080",
+                  "description": "Résection segmentaire/totale oesophage avec rétablissement continuité",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDE000170",
+                  "description": "Trachéotomie, trachéostomie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MDE000260",
+                  "description": "Cure chirurgicale atrésie oesophage",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ]
+            }
+          },
+          "titre_V": {
+            "nom": "ACTES PORTANT SUR LE RACHIS OU LA MOELLE EPINIERE",
+            "actes": [
+              {
+                "code": "MEB000010",
+                "description": "Discographie d'un disque",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "MEB000020",
+                "description": "Réduction scoliose par manoeuvre orthopédique",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "MEB000030",
+                "description": "Abord lésions rachidiennes voie postérieure sans greffon",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "MEB000100",
+                "description": "Traitement chirurgical spondylolisthésis",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "MEB000160",
+                "description": "Injection épidurale",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "MEB000190",
+                "description": "Mise en place traction cervicale (étrier, halo)",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "MEB000210",
+                "description": "Ostéosynthèse vertébrale par plaques/tiges",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "MEB000360",
+                "description": "Hernie discale cervicale - abord antérieur",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "MEB000410",
+                "description": "Hernie discale lombaire - traitement chirurgical",
+                "prise_en_charge": "Sans Accord Préalable"
+              }
+            ]
+          },
+          "titre_VI": {
+            "nom": "ACTES PORTANT SUR LE THORAX",
+            "chapitres": {
+              "sein": [
+                {
+                  "code": "MFB000010",
+                  "description": "Galactographie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFB000040",
+                  "description": "Ablation tumeur bénigne sein",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFB000060",
+                  "description": "Mastectomie partielle ou totale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFB000070",
+                  "description": "Mastectomie avec curage ganglionnaire axillaire",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFB000100",
+                  "description": "Reconstitution sein lambeau grand droit abdomen",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MFB000160",
+                  "description": "Mise en place prothèse mammaire après mastectomie",
+                  "prise_en_charge": "Accord Préalable"
+                }
+              ],
+              "plevre_bronches_poumon": [
+                {
+                  "code": "MFD010010",
+                  "description": "Spirographie complète avec mesure volume résiduel",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFD010050",
+                  "description": "Tests bronchodilatation ou reversibilité",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFD010090",
+                  "description": "Test marche 6 minutes",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFD010250",
+                  "description": "Fibroscopie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFD020020",
+                  "description": "Ablation segment ou poumon",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFD020080",
+                  "description": "Ponction plèvre à but diagnostic/thérapeutique",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFD020170",
+                  "description": "Thoracotomie exploratrice",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFD020220",
+                  "description": "Exérèse kyste hydatique par thoracotomie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "coeur_pericarde": [
+                {
+                  "code": "MFF010010",
+                  "description": "Electrocardiogramme 12 dérivations",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFF010030",
+                  "description": "Epreuve d'effort sous ECG",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFF010040",
+                  "description": "Holter ECG",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFF010060",
+                  "description": "Holter tensionnel",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFF010150",
+                  "description": "Cathétérisme coeur droit avec pressions",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFF010220",
+                  "description": "Choc électrique par défibrillateur",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFF020010",
+                  "description": "Ponction péricarde",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFF020040",
+                  "description": "Mise en place stimulateur électrosystolique",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MFF030020",
+                  "description": "Intervention cardiaque avec CEC - un seul orifice",
+                  "prise_en_charge": "Accord Préalable"
+                }
+              ]
+            }
+          },
+          "titre_VII": {
+            "nom": "ACTES PORTANT SUR L'ABDOMEN",
+            "chapitres": {
+              "estomac_intestin": [
+                {
+                  "code": "MGD000010",
+                  "description": "Gastrectomie 2/3 ou vagotomie + pyloroplastie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGD000060",
+                  "description": "Gastrectomie totale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGD000180",
+                  "description": "Appendicectomie à ciel ouvert ou coelioscopique",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGD000210",
+                  "description": "Colectomie segmentaire avec/sans rétablissement continuité",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGD000230",
+                  "description": "Colectomie totale (avec stomie)",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "foie_voies_biliaires_pancreas": [
+                {
+                  "code": "MGE000030",
+                  "description": "CPRE (cholangio-pancréatographie rétrograde)",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGE000040",
+                  "description": "CPRE avec sphinctérotomie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGE000070",
+                  "description": "Cholécystectomie par laparotomie ou coelioscopie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGE000180",
+                  "description": "Résection segmentaire du foie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGE000190",
+                  "description": "Hépatectomie réglée",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGE000250",
+                  "description": "Transplantation hépatique",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGE000280",
+                  "description": "Duodéno-pancréatectomie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "rectum_anus": [
+                {
+                  "code": "MGG000030",
+                  "description": "Rectoscopie ou rectosigmoidoscopie simple",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGG000050",
+                  "description": "Colofibroscopie colon gauche",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGG000150",
+                  "description": "Amputation/résection rectum voie abdominale/périnéale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGG000200",
+                  "description": "Reconstitution sphincter anal par plastic musculaire",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGG000230",
+                  "description": "Ablation tumeurs bénignes canal anal sous endoscopie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGG000310",
+                  "description": "Traitement hémorroïdes par excision",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MGG000370",
+                  "description": "Traitement fissure anale injections sclérosantes",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ]
+            }
+          },
+          "titre_VIII": {
+            "nom": "APPAREIL URINAIRE",
+            "chapitres": {
+              "endoscopie": [
+                {
+                  "code": "MHB000010",
+                  "description": "Cystoscopie/urétrocystoscopie femme",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHB000020",
+                  "description": "Cystoscopie/urétrocystoscopie homme/enfant",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHB000090",
+                  "description": "Electrocoagulation endoscopique tumeurs vésicales - 1ère séance femme",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHB000140",
+                  "description": "Résection endoscopique col vésical ou adénome prostatique",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHB000200",
+                  "description": "Cytomanométrie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "reins": [
+                {
+                  "code": "MHD000010",
+                  "description": "Ponction exploratrice kystes rein, biopsie rénale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHD000050",
+                  "description": "Transplantation rénale - donneur vivant",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MHD000070",
+                  "description": "Néphrectomie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHD000080",
+                  "description": "Néphrectomie élargie",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MHD000100",
+                  "description": "Pyélotomie, traitement kystes rein",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHD000140",
+                  "description": "Lithotripsie extra-corporelle",
+                  "prise_en_charge": "Accord Préalable"
+                }
+              ],
+              "vessie": [
+                {
+                  "code": "MHF000020",
+                  "description": "Pose sonde vésicale à demeure",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHF000050",
+                  "description": "Cystotomie, cystostomie sus-pubienne, lithotritie",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHF000070",
+                  "description": "Exérèse tumeur vésicale par cystectomie partielle",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHF000080",
+                  "description": "Cystectomie totale avec urétérostomie cutanée",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHF000120",
+                  "description": "Cure fistule vésico-vaginale/utérine/rectale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MHF000200",
+                  "description": "Traitement incontinence femme/homme",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ]
+            }
+          },
+          "titre_IX": {
+            "nom": "ACTES PORTANT SUR L'APPAREIL GENITAL MASCULIN",
+            "chapitres": {
+              "verge": [
+                {
+                  "code": "MIB000010",
+                  "description": "Opération thérapeutique phimosis après 1er mois",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MIB000030",
+                  "description": "Section ou plastic chirurgicale frein",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MIB000050",
+                  "description": "Electrocoagulation papillomes génitaux - tumeur unique",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MIB000090",
+                  "description": "Traitement hypospadias périnéal ou pénien",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MIB000130",
+                  "description": "Amputation partielle verge",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MIB000150",
+                  "description": "Circoncision",
+                  "prise_en_charge": "Accord Préalable"
+                }
+              ],
+              "prostate": [
+                {
+                  "code": "MIC000010",
+                  "description": "Ponction biopsie prostate",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MIC000030",
+                  "description": "Prostatectomie adénome un seul temps",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MIC000050",
+                  "description": "Prostatectomie pour cancer",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "bourses": [
+                {
+                  "code": "MID000010",
+                  "description": "Chirurgie isolée deux canaux déférents",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MID000050",
+                  "description": "Cure kyste cordon ou hydrocèle",
+                  "prise_en_charge": "Accord Préalable"
+                },
+                {
+                  "code": "MID000060",
+                  "description": "Cure torsion testicule, orchidectomie unilatérale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MID000070",
+                  "description": "Cure ectopie testiculaire ou varicocèle",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MID000090",
+                  "description": "Pose/ablation prothèse testicule",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MID000130",
+                  "description": "Orchidectomie cryptorchidie abdominale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ]
+            }
+          },
+          "titre_X": {
+            "nom": "ACTES PORTANT SUR L'APPAREIL GENITAL FEMININ",
+            "chapitres": {
+              "gynécologie_hors_grossesse": [
+                {
+                  "code": "MJB010010",
+                  "description": "Prélèvement gynécologique différents niveaux",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MJB010040",
+                  "description": "Pose ou retrait dispositif intra-utérin",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MJB010050",
+                  "description": "Colposcopie avec/sans prélèvement",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MJB010080",
+                  "description": "Traitement dysplasies col utérin par laser/électrocoagulation",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MJB010100",
+                  "description": "Exérèse/marsupialisation bartholinite unilatérale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MJB010110",
+                  "description": "Amputation ou ionisation col",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MJB010130",
+                  "description": "Hystérectomie vaginale",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MJB010140",
+                  "description": "Ablation cancer clitoris/vulve/vagin sans curage",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MJB010170",
+                  "description": "Opérations prolapsus vagin/périnée",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ],
+              "grossesse_extra_uterine": [
+                {
+                  "code": "MJB020010",
+                  "description": "Traitement grossesse extra-utérine",
+                  "prise_en_charge": "Sans Accord Préalable"
+                },
+                {
+                  "code": "MJB020020",
+                  "description": "Coelioscopie avec biopsie ou stérilisation tubaire",
+                  "prise_en_charge": "Sans Accord Préalable"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "actes_paramedicaux": {
+        "sage_femme": {
+          "nom": "SAGE FEMME",
+          "page": 64,
+          "actes": [
+            {
+              "code": "SAGE001",
+              "description": "Surveillance prénatale normale",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "SAGE002",
+              "description": "Accouchement voie basse sans complication",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "SAGE003",
+              "description": "Suivi postnatal mère et nouveau-né",
+              "prise_en_charge": "Sans Accord Préalable"
+            }
+          ]
+        },
+        "orthophonie": {
+          "nom": "ACTES D'ORTHOPHONIE",
+          "page": 64,
+          "actes": [
+            {
+              "code": "ORTH001",
+              "description": "Bilan orthophonique complet",
+              "prise_en_charge": "Accord Préalable"
+            },
+            {
+              "code": "ORTH002",
+              "description": "Rééducation troubles du langage oral",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "ORTH003",
+              "description": "Rééducation troubles de la déglutition",
+              "prise_en_charge": "Sans Accord Préalable"
+            }
+          ]
+        },
+        "orthoptie": {
+          "nom": "ACTES D'ORTHOPTIE",
+          "page": 65,
+          "actes": [
+            {
+              "code": "ORTO001",
+              "description": "Bilan orthoptique complet",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "ORTO002",
+              "description": "Rééducation strabisme",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "ORTO003",
+              "description": "Rééducation amblyopie",
+              "prise_en_charge": "Sans Accord Préalable"
+            }
+          ]
+        },
+        "physiotherapie": {
+          "nom": "PHYSIOTHERAPIE ET READAPTATION",
+          "page": 65,
+          "actes": [
+            {
+              "code": "KIN001",
+              "description": "Bilan kinésithérapique complet",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "KIN002",
+              "description": "Séance kinésithérapie respiratoire",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "KIN003",
+              "description": "Rééducation fonctionnelle post-traumatique",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "KIN004",
+              "description": "Massothérapie",
+              "prise_en_charge": "Sans Accord Préalable"
+            }
+          ]
+        },
+        "infirmiers": {
+          "nom": "ACTES INFIRMIERS",
+          "page": 67,
+          "sous_chapitres": {
+            "soins_courants": [
+              {
+                "code": "INF001",
+                "description": "Pansement simple",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "INF002",
+                "description": "Injection intramusculaire/sous-cutanée",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "INF003",
+                "description": "Prélèvement sanguin",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "INF004",
+                "description": "Pose perfusion intraveineuse",
+                "prise_en_charge": "Sans Accord Préalable"
+              }
+            ],
+            "soins_specialises": [
+              {
+                "code": "INF101",
+                "description": "Soins de stomie",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "INF102",
+                "description": "Soins de plaies complexes",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "INF103",
+                "description": "Soins palliatifs à domicile",
+                "prise_en_charge": "Sans Accord Préalable"
+              },
+              {
+                "code": "INF104",
+                "description": "Surveillance monitoring cardiaque",
+                "prise_en_charge": "Sans Accord Préalable"
+              }
+            ]
+          }
+        }
+      },
+      "radiologie": {
+        "radiodiagnostic": {
+          "nom": "ACTES DE RADIODIAGNOSTIC",
+          "page": 69,
+          "actes": [
+            {
+              "code": "RAD001",
+              "description": "Radiographie standard - 1 incidence",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "RAD002",
+              "description": "Scanner crânien sans injection",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "RAD003",
+              "description": "IRM articulaire",
+              "prise_en_charge": "Accord Préalable"
+            },
+            {
+              "code": "RAD004",
+              "description": "Échographie abdominale",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "RAD005",
+              "description": "Mammographie bilatérale",
+              "prise_en_charge": "Sans Accord Préalable"
+            }
+          ]
+        },
+        "radiologie_interventionnelle": {
+          "nom": "RADIOLOGIE INTERVENTIONNELLE",
+          "actes": [
+            {
+              "code": "RINT001",
+              "description": "Angioplastie coronaire",
+              "prise_en_charge": "Accord Préalable"
+            },
+            {
+              "code": "RINT002",
+              "description": "Embolisation artérielle",
+              "prise_en_charge": "Accord Préalable"
+            },
+            {
+              "code": "RINT003",
+              "description": "Ponction biopsie guidée",
+              "prise_en_charge": "Sans Accord Préalable"
+            }
+          ]
+        },
+        "radiotherapie": {
+          "nom": "RADIOTHERAPIE",
+          "actes": [
+            {
+              "code": "RTH001",
+              "description": "Séance radiothérapie externe",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "RTH002",
+              "description": "Curiethérapie gynécologique",
+              "prise_en_charge": "Accord Préalable"
+            },
+            {
+              "code": "RTH003",
+              "description": "Radiothérapie stéréotaxique",
+              "prise_en_charge": "Accord Préalable"
+            }
+          ]
+        }
+      },
+      "biologie_medicale": {
+        "anatomie_pathologique": {
+          "nom": "ANATOMIE CYTOLOGIE PATHOLOGIQUES",
+          "page": 79,
+          "actes": [
+            {
+              "code": "AP001",
+              "description": "Examen cytologique frottis cervico-vaginal",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "AP002",
+              "description": "Examen histologique biopsie",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "AP003",
+              "description": "Examen pièce opératoire",
+              "prise_en_charge": "Sans Accord Préalable"
+            }
+          ]
+        },
+        "microbiologie": {
+          "nom": "MICROBIOLOGIE",
+          "actes": [
+            {
+              "code": "MICRO001",
+              "description": "Examen direct et culture",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "MICRO002",
+              "description": "Antibiogramme",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "MICRO003",
+              "description": "Sérologie infectieuse",
+              "prise_en_charge": "Sans Accord Préalable"
+            }
+          ]
+        },
+        "biochimie": {
+          "nom": "BIOCHIMIE CLINIQUE",
+          "actes": [
+            {
+              "code": "BIO001",
+              "description": "Bilan rénal (créatinine, urée)",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "BIO002",
+              "description": "Bilan hépatique (transaminases, bilirubine)",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "BIO003",
+              "description": "Glycémie à jeun",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "BIO004",
+              "description": "Lipidogramme complet",
+              "prise_en_charge": "Sans Accord Préalable"
+            }
+          ]
+        },
+        "hematologie": {
+          "nom": "HEMATOLOGIE",
+          "actes": [
+            {
+              "code": "HEMA001",
+              "description": "Numération formule sanguine",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "HEMA002",
+              "description": "Temps de coagulation",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "HEMA003",
+              "description": "Groupage sanguin",
+              "prise_en_charge": "Sans Accord Préalable"
+            }
+          ]
+        },
+        "immunologie": {
+          "nom": "IMMUNOLOGIE",
+          "actes": [
+            {
+              "code": "IMM001",
+              "description": "Dosage immunoglobulines",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "IMM002",
+              "description": "Marqueurs tumoraux",
+              "prise_en_charge": "Sans Accord Préalable"
+            },
+            {
+              "code": "IMM003",
+              "description": "Auto-anticorps",
+              "prise_en_charge": "Sans Accord Préalable"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

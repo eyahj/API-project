@@ -1,0 +1,113 @@
+{
+  "comparison": {
+    "title": "Quelle filière choisir ?",
+    "subtitle": "Comparaison simplifiée des trois filières CNAM",
+    "explanation": "Cette comparaison est indicative. Les notes vont de 1 (faible) à 5 (excellent) et reflètent le niveau de liberté, de simplicité et de charge financière pour l’assuré.",
+
+    "criteria": [
+      {
+        "name": "Liberté de choix",
+        "key": "liberte",
+        "description": "Possibilité de choisir librement ses prestataires"
+      },
+      {
+        "name": "Avance de frais",
+        "key": "avance",
+        "description": "Niveau d’avance financière avant prise en charge"
+      },
+      {
+        "name": "Coût pour l’assuré",
+        "key": "cout",
+        "description": "Charge financière globale pour l’assuré"
+      },
+      {
+        "name": "Simplicité des démarches",
+        "key": "simplicite",
+        "description": "Facilité d’accès et de gestion"
+      },
+      {
+        "name": "Délais",
+        "key": "delais",
+        "description": "Délais d’accès aux soins ou de traitement"
+      }
+    ],
+
+    "scores": {
+      "public": {
+        "liberte": 1,
+        "avance": 5,
+        "cout": 5,
+        "simplicite": 5,
+        "delais": 2
+      },
+      "private": {
+        "liberte": 3,
+        "avance": 5,
+        "cout": 4,
+        "simplicite": 4,
+        "delais": 2
+      },
+      "reimbursement": {
+        "liberte": 5,
+        "avance": 1,
+        "cout": 3,
+        "simplicite": 2,
+        "delais": 3
+      }
+    },
+
+    "summary_table": [
+      {
+        "criteria": "Coût pour l’assuré",
+        "public": "Très faible",
+        "private": "Faible à modéré",
+        "reimbursement": "Modéré à élevé"
+      },
+      {
+        "criteria": "Liberté de choix",
+        "public": "Limitée au public",
+        "private": "Encadrée",
+        "reimbursement": "Très élevée"
+      },
+      {
+        "criteria": "Avance de frais",
+        "public": "Aucune ou minimale",
+        "private": "Limitée",
+        "reimbursement": "Totale"
+      }
+    ],
+
+    "recommendations": [
+      {
+        "profile": "Famille avec budget limité",
+        "recommended": "public",
+        "reason": "Coût minimal et démarches simples"
+      },
+      {
+        "profile": "Actif souhaitant le secteur privé",
+        "recommended": "private",
+        "reason": "Bon équilibre entre coût et liberté"
+      },
+      {
+        "profile": "Utilisateur privilégiant la liberté totale",
+        "recommended": "reimbursement",
+        "reason": "Choix libre des prestataires"
+      }
+    ],
+
+    "decision_scenarios": [
+      {
+        "situation": "Vous souhaitez éviter toute avance de frais",
+        "best_choice": "public"
+      },
+      {
+        "situation": "Vous voulez consulter dans le privé sans gérer de dossiers",
+        "best_choice": "private"
+      },
+      {
+        "situation": "Vous voulez consulter librement tous vos prestataires",
+        "best_choice": "reimbursement"
+      }
+    ]
+  }
+}

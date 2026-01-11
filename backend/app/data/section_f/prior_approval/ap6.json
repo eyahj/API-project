@@ -1,0 +1,19 @@
+{
+  "id": "ap6",
+  "code": "AP6",
+  "name": "Demande de prise en charge de lithotripsie externe",
+  "category": "prior_approval",
+  "icon": "💎",
+  "when_to_use": "Document pour Demande de prise en charge de lithotripsie externe",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/ap6_lithotripsie.pdf"
+  }
+}

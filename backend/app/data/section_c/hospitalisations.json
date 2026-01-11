@@ -1,0 +1,145 @@
+{
+  "service_id": "hospitalisations",
+  "name": "Hospitalisations",
+  "name_ar": "الاستشفاء",
+  "description": "Liste officielle des hospitalisations prises en charge par la CNAM dans les hôpitaux publics et les cliniques privées conventionnées.",
+  "legal_reference": {
+    "text": "Arrêté conjoint MASSTE–MSP du 29 juin 2007",
+    "scope": "Cliniques privées conventionnées"
+  },
+  "last_updated": "2007-06-29",
+
+  "global_rules": {
+    "applies_to_all_insured": true,
+    "independent_of_filiere": true,
+    "explanation": "Les conditions de prise en charge des hospitalisations sont identiques quel que soit le choix de la filière (publique, privée ou remboursement)."
+  },
+ 
+  "coverage_by_sector": {
+    "public_hospitals": {
+      "coverage": "Prise en charge directe par la CNAM",
+      "insured_pays": "Ticket modérateur uniquement",
+      "prior_approval_required": false,
+      "notes": "Toute hospitalisation est couverte dans les hôpitaux publics."
+    },
+    "private_clinics": {
+      "coverage": "Limitée aux actes listés par arrêté",
+      "insured_options": [
+        "Accord préalable pour éviter l’avance des frais",
+        "Paiement total puis remboursement via bulletin de soins"
+      ],
+      "prior_approval_required": true,
+      "mandatory_for": [
+        "Interventions cardiovasculaires",
+        "Certaines chirurgies lourdes"
+      ]
+    }
+  },
+
+  "specialties": [
+    {
+      "id": "obstetrique",
+      "name": "Obstétrique",
+      "acts": [
+        {
+          "code": "MJC030010",
+          "official_name": "Accouchement d'un fœtus unique en présentation céphalique",
+          "simple_explanation": "Accouchement normal par voie basse.",
+          "prior_approval": false
+        },
+        {
+          "code": "MJC030030",
+          "official_name": "Accouchement par le siège",
+          "simple_explanation": "Accouchement avec présentation par le siège.",
+          "prior_approval": false
+        },
+        {
+          "code": "MJC030020",
+          "official_name": "Accouchement gémellaire",
+          "simple_explanation": "Accouchement de jumeaux.",
+          "prior_approval": false
+        },
+        {
+          "code": "MJC030040",
+          "official_name": "Accouchement par césarienne",
+          "simple_explanation": "Accouchement par intervention chirurgicale.",
+          "prior_approval": true
+        }
+      ]
+    },
+
+    {
+      "id": "chirurgie_generale",
+      "name": "Chirurgie générale",
+      "acts": [
+        { "code": "MGE000070", "official_name": "Cholécystectomie", "prior_approval": true },
+        { "code": "MGG000280", "official_name": "Mise à plat des abcès et fistules intra-sphinctériens", "prior_approval": true },
+        { "code": "MGG000290", "official_name": "Traitement des fistules à trajet simple", "prior_approval": true },
+        { "code": "MGG000300", "official_name": "Traitement des fistules extra-sphinctériennes multiramifiées", "prior_approval": true },
+        { "code": "MGG000310", "official_name": "Traitement des hémorroïdes par excision", "prior_approval": false },
+        { "code": "MGG000330", "official_name": "Hémorroïdectomie type Milligan-Morgan", "prior_approval": false },
+        { "code": "MGG000380", "official_name": "Excision fissure anale par électrocoagulation", "prior_approval": false },
+        { "code": "MGG000390", "official_name": "Traitement fissure anale par dilatation", "prior_approval": false },
+        { "code": "MGD000210", "official_name": "Colectomie segmentaire", "prior_approval": true },
+        { "code": "MGD000220", "official_name": "Hémicolectomie", "prior_approval": true },
+        { "code": "MGD000230", "official_name": "Colectomie totale avec stomie", "prior_approval": true },
+        { "code": "MGD000240", "official_name": "Colectomie totale avec anastomose iléo-rectale", "prior_approval": true }
+      ]
+    },
+
+    {
+      "id": "urologie",
+      "name": "Urologie",
+      "acts": [
+        { "code": "MHB000140", "official_name": "Résection endoscopique d’un adénome prostatique", "prior_approval": true },
+        { "code": "MIC000030", "official_name": "Prostatectomie pour adénome", "prior_approval": true },
+        { "code": "MID000070", "official_name": "Cure d’ectopie testiculaire ou varicocèle", "prior_approval": false },
+        { "code": "MHF000070", "official_name": "Cystectomie partielle", "prior_approval": true },
+        { "code": "MHF000080", "official_name": "Cystectomie totale avec abouchement cutané", "prior_approval": true },
+        { "code": "MHF000090", "official_name": "Cystectomie avec urétérostomie transintestinale", "prior_approval": true },
+        { "code": "MHF000100", "official_name": "Cystectomie avec greffon intestinal", "prior_approval": true }
+      ]
+    },
+
+    {
+      "id": "orthopedie",
+      "name": "Orthopédie",
+      "acts": [
+        { "code": "MAB030210", "official_name": "Ostéosynthèse", "prior_approval": true },
+        { "code": "MAD030380", "official_name": "Arthroplastie avec prothèse céphalique", "prior_approval": true },
+        { "code": "MAD030420", "official_name": "Prothèse totale de la hanche (>60 ans)", "prior_approval": true }
+      ]
+    },
+
+    {
+      "id": "orl",
+      "name": "ORL",
+      "acts": [
+        { "code": "MCD030040", "official_name": "Drainage transtympanique", "prior_approval": false },
+        { "code": "MCD030090", "official_name": "Myringoplastie", "prior_approval": false },
+        { "code": "MCF040010", "official_name": "Adénoïdectomie", "prior_approval": false },
+        { "code": "MCF040020", "official_name": "Amygdalectomie", "prior_approval": false }
+      ]
+    },
+
+    {
+      "id": "neurochirurgie",
+      "name": "Neurochirurgie",
+      "acts": [
+        { "code": "MEB000380", "official_name": "Laminectomie (<3 étages)", "prior_approval": true },
+        { "code": "MEB000390", "official_name": "Laminectomie (>3 étages)", "prior_approval": true },
+        { "code": "MEB000340", "official_name": "Laminoplastie", "prior_approval": true }
+      ]
+    },
+
+    {
+      "id": "ophtalmologie",
+      "name": "Ophtalmologie",
+      "acts": [
+        { "code": "MCC070110", "official_name": "Cataracte par phacoémulsification avec implant", "prior_approval": false },
+        { "code": "MCC100010", "official_name": "Chirurgie du strabisme", "prior_approval": false },
+        { "code": "MCC090030", "official_name": "Chirurgie du glaucome", "prior_approval": false }
+      ]
+    }
+  ]
+}

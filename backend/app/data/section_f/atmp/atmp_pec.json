@@ -1,0 +1,19 @@
+{
+  "id": "atmp_pec",
+  "code": "ATMP-PEC",
+  "name": "ATMP - Demande de prise en charge de soins et d'appareillage",
+  "category": "atmp",
+  "icon": "🛠️",
+  "when_to_use": "Document pour ATMP - Demande de prise en charge de soins et d'appareillage",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/atmp_pec_soins.pdf"
+  }
+}

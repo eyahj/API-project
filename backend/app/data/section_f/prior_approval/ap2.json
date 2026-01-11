@@ -1,0 +1,19 @@
+{
+  "id": "ap2",
+  "code": "AP2",
+  "name": "Demande d'examen par imagerie médicale",
+  "category": "prior_approval",
+  "icon": "📸",
+  "when_to_use": "Document pour Demande d'examen par imagerie médicale",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/ap2_imagerie.pdf"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "reimbursement",
+  "name": "Système de remboursement",
+  "name_ar": "نظام الاسترداد",
+  "tagline": "Liberté de choix avec remboursement après paiement",
+
+  "overview": {
+    "short_description": "Le système de remboursement offre une liberté totale de choix du prestataire, en contrepartie d’une avance des frais et de démarches administratives."
+  },
+
+  "best_for": {
+    "profiles": [
+      "Vous souhaitez une liberté totale de choix",
+      "Vous pouvez avancer les frais médicaux",
+      "Vous préférez gérer vous-même vos démarches"
+    ],
+    "icon": "💰"
+  },
+
+  "scope_of_care": {
+    "description": "Ce système couvre les soins réalisés auprès de prestataires conventionnés, dans la limite des règles de prise en charge et du plafond annuel.",
+    "included_services": [
+      "Consultations médicales",
+      "Actes médicaux",
+      "Examens et analyses",
+      "Médicaments",
+      "Hospitalisations",
+      "APCI"
+    ]
+  },
+
+  "how_it_works": {
+    "simple_explanation": "L’assuré paie l’intégralité des frais médicaux, puis dépose un dossier de remboursement auprès de la CNAM.",
+    "key_principle": "Le remboursement est soumis à des délais et à un plafond annuel.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Consulter le prestataire",
+        "description": "L’assuré consulte le prestataire de son choix et règle les frais."
+      },
+      {
+        "step": 2,
+        "title": "Conserver les justificatifs",
+        "description": "Ordonnances, factures et reçus doivent être conservés."
+      },
+      {
+        "step": 3,
+        "title": "Déposer la demande",
+        "description": "Le dossier de remboursement est déposé auprès de la CNAM."
+      },
+      {
+        "step": 4,
+        "title": "Recevoir le remboursement",
+        "description": "La CNAM rembourse selon les règles en vigueur."
+      }
+    ]
+  },
+
+  "payment_method": {
+    "type": "Remboursement différé",
+    "explanation": "Le remboursement intervient après paiement, dans la limite du plafond annuel."
+  },
+
+  "advantages": [
+    "Liberté totale de choix du prestataire",
+    "Aucune contrainte de parcours de soins",
+    "Accès au secteur public et privé"
+  ],
+
+  "limitations": [
+    "Avance complète des frais",
+    "Plafond annuel de remboursement",
+    "Démarches administratives nécessaires",
+    "Délais de remboursement"
+  ],
+
+  "key_constraints": {
+    "plafond_annuel": "Le remboursement est limité par un plafond annuel.",
+    "delai_depot": "Les demandes doivent être déposées dans un délai réglementaire."
+  },
+
+  "when_to_choose": [
+    "Si vous privilégiez la liberté totale de choix",
+    "Si vous pouvez avancer les frais médicaux",
+    "Si vous acceptez les démarches administratives"
+  ],
+
+  "faqs": [
+    {
+      "question": "Que se passe-t-il si je dépasse le plafond annuel ?",
+      "answer": "Les frais dépassant le plafond ne sont pas remboursés."
+    },
+    {
+      "question": "Combien de temps pour recevoir le remboursement ?",
+      "answer": "Le délai dépend du traitement du dossier par la CNAM."
+    }
+  ],
+
+  "next_actions": [
+    {
+      "title": "Télécharger le bulletin de soins",
+      "link": "/public/documents/bs1",
+      "icon": "📄"
+    },
+    {
+      "title": "Comprendre le plafond annuel",
+      "link": "/public/key-concepts/plafond-annuel",
+      "icon": "📊"
+    }
+  ]
+}

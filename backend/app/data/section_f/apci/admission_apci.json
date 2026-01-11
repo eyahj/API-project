@@ -1,0 +1,19 @@
+{
+  "id": "admission_apci",
+  "code": "APCI-01",
+  "name": "Demande d’admission en APCI",
+  "category": "apci",
+  "icon": "📝",
+  "when_to_use": "Document pour Demande d’admission en APCI",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/admission_apci.pdf"
+  }
+}

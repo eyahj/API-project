@@ -1,0 +1,44 @@
+[
+  {
+    "id": "reimbursement",
+    "name": "Remboursements",
+    "icon": "💰",
+    "description": "Get money back after paying for care"
+  },
+  {
+    "id": "prior_approval",
+    "name": "Accords préalables & Prises en charge",
+    "icon": "📋",
+    "description": "Ask CNAM permission before doing costly or specific care"
+  },
+  {
+    "id": "benefits",
+    "name": "Indemnités & Congés",
+    "icon": "💵",
+    "description": "Compensation for loss of income (illness, maternity, etc.)"
+  },
+  {
+    "id": "care_pathway",
+    "name": "Filière & Médecin de famille",
+    "icon": "�",
+    "description": "Choose or change how you access healthcare"
+  },
+  {
+    "id": "apci",
+    "name": "Maladies coûteuses (APCI)",
+    "icon": "⚕️",
+    "description": "Request 100% coverage for long-term or costly diseases"
+  },
+  {
+    "id": "atmp",
+    "name": "Accidents de travail & Maladies professionnelles (ATMP)",
+    "icon": "⚠️",
+    "description": "Work-related accidents or occupational diseases"
+  },
+  {
+    "id": "special_care",
+    "name": "Soins spécifiques",
+    "icon": "🧖‍♂️",
+    "description": "Non-standard or special treatments"
+  }
+]

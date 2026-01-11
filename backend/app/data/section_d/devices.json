@@ -1,0 +1,1154 @@
+{
+  "medical_devices": {
+    "oxygen_therapy": [
+      {
+        "code": "3010100",
+        "name": "Oxygénothérapie par bouteilles (demande initiale : Kit + charge d'oxygène)",
+        "type": "oxygen_therapy"
+      },
+      {
+        "code": "3010200",
+        "name": "Oxygénothérapie par bouteilles (renouvellement : charge d'oxygène)",
+        "type": "oxygen_therapy"
+      },
+      {
+        "code": "3020000",
+        "name": "Oxygénothérapie par concentrateur",
+        "type": "oxygen_therapy"
+      }
+    ],
+    
+    "ostomy_and_sphincter_devices": [
+      {
+        "code": "3110100",
+        "name": "Poches + supports pour colostomie",
+        "type": "ostomy"
+      },
+      {
+        "code": "3110200",
+        "name": "Poches + supports pour ilfostomie",
+        "type": "ostomy"
+      },
+      {
+        "code": "3110300",
+        "name": "Poches + supports + sacs à urine pour urétérostomie",
+        "type": "ostomy"
+      },
+      {
+        "code": "3110400",
+        "name": "Poche auto-adhésive (système à une pièce)",
+        "type": "ostomy"
+      },
+      {
+        "code": "3110500",
+        "name": "Etuis péniens + sacs à urine",
+        "type": "urology"
+      },
+      {
+        "code": "3110600",
+        "name": "Système d'irrigation",
+        "type": "ostomy"
+      },
+      {
+        "code": "3120100",
+        "name": "Sonde vésicale pour auto sondage",
+        "type": "urology"
+      },
+      {
+        "code": "3120210",
+        "name": "Sonde vésicale à demeure + sac à urine",
+        "type": "urology"
+      }
+    ],
+    
+    "hearing_devices": [
+      {
+        "code": "3210110",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité moyenne ou sévère unilatérale",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3210120",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité moyenne ou sévère unilatérale (renouvellement suite à perte)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3210130",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité moyenne ou sévère unilatérale (renouvellement suite à détérioration)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3210210",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité moyenne ou sévère bilatérale",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3210220",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité moyenne ou sévère bilatérale (renouvellement suite à perte)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3210230",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité moyenne ou sévère bilatérale (renouvellement suite à détérioration)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3210310",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité profonde unilatérale",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3210320",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité profonde unilatérale (renouvellement suite à perte)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3210330",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité profonde unilatérale (renouvellement suite à détérioration)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3210410",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité profonde bilatérale",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3210420",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité profonde bilatérale (renouvellement suite à perte)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3210430",
+        "name": "Prothèse auditive : Contour d'oreille pour surdité profonde bilatérale (renouvellement suite à détérioration)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3220110",
+        "name": "Prothèse auditive : Branche de lunettes pour une seule oreille",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3220120",
+        "name": "Prothèse auditive : Branche de lunettes pour une seule oreille (renouvellement suite à perte)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3220130",
+        "name": "Prothèse auditive : Branche de lunettes pour une seule oreille (renouvellement suite à détérioration)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3220210",
+        "name": "Prothèse auditive : Branche de lunettes pour les deux oreilles",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3220220",
+        "name": "Prothèse auditive : Branche de lunettes pour les deux oreilles (renouvellement suite à perte)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3220230",
+        "name": "Prothèse auditive : Branche de lunettes pour les deux oreilles (renouvellement suite à détérioration)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3230110",
+        "name": "Prothèse auditive : boîtier pour une seule oreille",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3230120",
+        "name": "Prothèse auditive : boîtier pour une seule oreille (renouvellement suite à perte)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3230130",
+        "name": "Prothèse auditive : boîtier pour une seule oreille (renouvellement suite à détérioration)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3230240",
+        "name": "Prothèse auditive : boîtier pour les deux oreilles",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3230250",
+        "name": "Prothèse auditive : boîtier pour les deux oreilles (renouvellement suite à perte)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3240110",
+        "name": "Prothèse auditive : Intra-auriculaire (les intras) pour une seule oreille",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3240120",
+        "name": "Prothèse auditive : Intra-auriculaire (les intras) pour une seule oreille (renouvellement suite à détérioration)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3240130",
+        "name": "Prothèse auditive : Intra-auriculaire (les intras) pour une seule oreille (renouvellement suite à détérioration)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3240140",
+        "name": "Prothèse auditive : Intra-auriculaire (les intras) pour une seule oreille (renouvellement suite à détérioration)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3240150",
+        "name": "Prothèse auditive : Intra-auriculaire (les intras) pour une seule oreille (renouvellement suite à perte)",
+        "type": "hearing_aid"
+      },
+      {
+        "code": "3250500",
+        "name": "Accessoires pour implant cochléaire (microphone émetteur)",
+        "type": "cochlear_implant"
+      },
+      {
+        "code": "3250510",
+        "name": "Accessoires pour implant cochléaire (câble court)",
+        "type": "cochlear_implant"
+      },
+      {
+        "code": "3250520",
+        "name": "Accessoires pour implant cochléaire (câble long)",
+        "type": "cochlear_implant"
+      },
+      {
+        "code": "3250530",
+        "name": "Accessoires pour implant cochléaire (antenne émettrice)",
+        "type": "cochlear_implant"
+      }
+    ],
+    
+    "ocular_devices": [
+      {
+        "code": "3310110",
+        "name": "Lunettes de vue pour déficit simple",
+        "type": "eyeglasses"
+      },
+      {
+        "code": "3310120",
+        "name": "Lunettes de vue pour déficit simple (remplacement de verre)",
+        "type": "eyeglasses"
+      },
+      {
+        "code": "3310130",
+        "name": "Lunettes de vue pour déficit simple (renouvellement suite à perte ou détérioration)",
+        "type": "eyeglasses"
+      },
+      {
+        "code": "3310210",
+        "name": "Lunettes de vue pour déficit double",
+        "type": "eyeglasses"
+      },
+      {
+        "code": "3310220",
+        "name": "Lunettes de vue pour déficit double (remplacement de verre)",
+        "type": "eyeglasses"
+      },
+      {
+        "code": "3310230",
+        "name": "Lunettes de vue pour déficit double (renouvellement suite à perte ou détérioration)",
+        "type": "eyeglasses"
+      },
+      {
+        "code": "3320100",
+        "name": "Lemilles de contacte",
+        "type": "contact_lenses"
+      },
+      {
+        "code": "3320200",
+        "name": "Prothèse oculaire",
+        "type": "ocular_prosthesis"
+      },
+      {
+        "code": "3330100",
+        "name": "Implant cristallinien + ampoule de hélon",
+        "type": "ocular_implant"
+      },
+      {
+        "code": "3330200",
+        "name": "Sonde bicanaliculaire",
+        "type": "ocular_device"
+      },
+      {
+        "code": "3330300",
+        "name": "DK line",
+        "type": "ocular_device"
+      },
+      {
+        "code": "3330400",
+        "name": "Huile de silicone",
+        "type": "ocular_material"
+      },
+      {
+        "code": "3330500",
+        "name": "Bille en silicone",
+        "type": "ocular_material"
+      },
+      {
+        "code": "3330600",
+        "name": "Bille en hydroxiapatite",
+        "type": "ocular_material"
+      },
+      {
+        "code": "3330700",
+        "name": "Conformateur",
+        "type": "ocular_device"
+      },
+      {
+        "code": "3330800",
+        "name": "Implant ARTISAN",
+        "type": "ocular_implant"
+      },
+      {
+        "code": "3330900",
+        "name": "Valve pour Glaucone",
+        "type": "ocular_device"
+      }
+    ],
+    
+    "custom_orthopedic_devices": {
+      "lower_limb_prosthetics_children": [
+        {
+          "code": "3511101",
+          "name": "Prothèse tibiale conventionnelle, type PTB / emboiture en résine/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511102",
+          "name": "Prothèse tibiale conventionnelle, type PTK-PTS, / emboiture en résine/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511103",
+          "name": "Orthoprothèse pour agénésie tibiale/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511104",
+          "name": "Orthoprothèse pour agénésie du fémur/ non articulée au genou/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511105",
+          "name": "Orthoprothèse pour agénésie du fémur/ articulée au genou/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511106",
+          "name": "Prothèse type GRITTI conventionnelle/emboiture en résine/articulation monoaxiale/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511107",
+          "name": "Prothèse fémorale, type conventionnelle/ emboiture en résine/genou mollet monoaxial/pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511108",
+          "name": "Prothèse fémorale/ emboiture en résine/ type modulaire avec genou libre/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511109",
+          "name": "Prothèse fémorale/ emboiture en résine/ type modulaire/ genou avec verrou/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511110",
+          "name": "Prothèse CANADIENNE conventionnelle/Coque en résine/genou avec verrou/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511111",
+          "name": "Prothèse CANADIENNE modulaire/ Coque en résine/genou libre/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511112",
+          "name": "Prothèse CANADIENNE modulaire/ Coque en résine/genou avec verrou/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511113",
+          "name": "Prothèse fémorale provisoire sur pilon en bois/ emboiture réglable/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3511114",
+          "name": "Changement d'emboiture en résine pour prothèse tibiale/",
+          "category": "prosthetic_component",
+          "age_group": "child"
+        },
+        {
+          "code": "3511115",
+          "name": "Changement d'emboiture en résine pour prothèse GRITTI/",
+          "category": "prosthetic_component",
+          "age_group": "child"
+        },
+        {
+          "code": "3511116",
+          "name": "Changement d'emboiture en bois pour prothèse fémorale/",
+          "category": "prosthetic_component",
+          "age_group": "child"
+        },
+        {
+          "code": "3511117",
+          "name": "Changement d'emboiture en résine pour prothèse fémorale/",
+          "category": "prosthetic_component",
+          "age_group": "child"
+        },
+        {
+          "code": "3511118",
+          "name": "Changement de la coquille en résine pour prothèse CANADIENNE/",
+          "category": "prosthetic_component",
+          "age_group": "child"
+        },
+        {
+          "code": "3511119",
+          "name": "Changement de soft socket pour prothèse tibiale/",
+          "category": "prosthetic_component",
+          "age_group": "child"
+        },
+        {
+          "code": "3511120",
+          "name": "Changement de soft socket pour prothèse GRITTI/",
+          "category": "prosthetic_component",
+          "age_group": "child"
+        },
+        {
+          "code": "3511121",
+          "name": "Changement de bretelle de suspension pour prothèse PTB/",
+          "category": "prosthetic_component",
+          "age_group": "child"
+        },
+        {
+          "code": "3511122",
+          "name": "Ceinture de suspension pour prothèse fémorale/",
+          "category": "prosthetic_component",
+          "age_group": "child"
+        },
+        {
+          "code": "3511123",
+          "name": "Recollage de la partie inférieure pour prothèse tibiale/",
+          "category": "prosthetic_repair",
+          "age_group": "child"
+        },
+        {
+          "code": "3511124",
+          "name": "Changement de revêtement en mousse pour prothèse modulaire",
+          "category": "prosthetic_component",
+          "age_group": "child"
+        }
+      ],
+      
+      "lower_limb_prosthetics_adults": [
+        {
+          "code": "3511201",
+          "name": "Prothèse tibiale conventionnelle type PTB / emboiture en résine/ pied sach/bretelle d'attache",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511202",
+          "name": "Prothèse tibiale conventionnelle type PTB / emboiture en résine/ pied articulé/bretelle d'attache",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511203",
+          "name": "Prothèse tibiale modulaire type PTB / emboiture en résine/ montage acier/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511204",
+          "name": "Prothèse tibiale modulaire type PTB / emboiture en résine/ montage acier/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511205",
+          "name": "Prothèse tibiale modulaire type PTB / emboiture en résine/ montage titane/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511206",
+          "name": "Prothèse tibiale modulaire type PTB / emboiture en résine/ montage titane/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511207",
+          "name": "Prothèse tibiale conventionnelle type PTK-PTS/ emboiture en résine/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511208",
+          "name": "Prothèse tibiale conventionnelle type PTK-PTS/ emboiture en résine/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511209",
+          "name": "Prothèse tibiale modulaire type PTK-PTS/ emboiture en résine/ montage acier/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511210",
+          "name": "Prothèse tibiale modulaire type PTK-PTS/ emboiture en résine/ montage acier/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511211",
+          "name": "Prothèse tibiale modulaire type PTK-PTS/ emboiture en résine/ montage titane/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511212",
+          "name": "Prothèse tibiale modulaire type PTK-PTS/emboiture en résine/ montage titane/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511213",
+          "name": "Prothèse tibiale classique/ cuissard en cuir à mouler et paire de montants articulés au genou/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511214",
+          "name": "Prothèse tibiale classique/ cuissard en cuir à mouler et paire de montants articulés au genou/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511215",
+          "name": "Prothèse pour amputation de la jambe à genou fléchi/emboiture en cuir/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511216",
+          "name": "Prothèse GRITTI conventionnelle/emboiture en résine /genou mollet monoaxial/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511217",
+          "name": "Prothèse GRITTI conventionnelle/emboiture en résine /genou mollet monoaxial/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511218",
+          "name": "Prothèse GRITTI conventionnelle/emboiture en résine/ montant en acier articulé/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511219",
+          "name": "Prothèse GRITTI modulaire/emboiture en résine/ genou multiaxial / avec rappel mécanique/ montage acier/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511220",
+          "name": "Prothèse GRITTI modulaire/emboiture en résine/ genou multiaxial/avec verrou/montage acier/pied sach",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511221",
+          "name": "Prothèse GRITTI modulaire/ emboiture en résine/ genou multiaxial/avec verrou ajustable/ montage titane/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511222",
+          "name": "Prothèse GRITTI modulaire/emboiture en résine/ genou multiaxial/ avec verrou/ montage titane/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511223",
+          "name": "Prothèse GRITTI modulaire/ emboiture en résine/articulation de genou modulaire/ avec régulateur hydraulique/ montage titane/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511224",
+          "name": "Prothèse tibiale sur pilon rigide/ en bois/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511225",
+          "name": "Prothèse fémorale sur pilon rigide/ en bois/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511226",
+          "name": "Prothèse fémorale sur pilon articulé au genou/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511227",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en bois/ genou mollet matière plastique/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511228",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en résine/ genou mollet matière plastique/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511229",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en bois/ genou mollet matière plastique/ pied articulé /",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511230",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en résine/ genou mollet matière plastique/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511231",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en bois/ genou mollet monoaxial en bois/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511232",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en résine/ genou mollet monoaxial en bois/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511233",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en cuir avec montants de renforcement/ genou blocable/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511234",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en bois/ genou blocable/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511235",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en résine/ genou mollet monoaxial/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511236",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en bois/ genou mollet avec butée centrale/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511237",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en résine/ genou mollet avec frein de glissement/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511238",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en résine/ genou mollet avec butée centrale/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511239",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en résine/ genou mollet JUPA/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511240",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en bois/ genou mollet avec phase de marche/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511241",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en résine/ genou mollet avec phase de marche/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511242",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en bois/ genou mollet avec frein de glissement/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511243",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en bois/ genou mollet LANG/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511244",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en résine/ genou mollet LANG/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511245",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en bois/ genou mollet à verrouillage central avec bouton/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511246",
+          "name": "Prothèse fémorale conventionnelle/ emboiture en résine/ genou mollet à verrouillage central avec bouton/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511247",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en acier/ articulation de genou avec frein et rappel/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511248",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ articulation de genou multiaxiale/ montage en acier/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511249",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en acier/genou multiaxial/ articulation blocable pour moignon très court/ ceinture pelvienne/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511250",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en acier/ articulation de genou monoaxiale avec rappel/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511251",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en acier/ articulation de genou monoaxiale avec verrou réglable/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511252",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en acier/ articulation de genou monoaxiale avec frein d'axe et rappel modulaire/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511253",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en acier/ articulation de genou monoaxiale avec frein et rappel intégrés/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511254",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en acier/ articulation de genou modulaire multiaxiale avec frein et rappel intégrés/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511255",
+          "name": "Prothèse fémorale modulaire/ emboiture en bois/ montage en acier/ articulation de genou modulaire multiaxiale/ avec frein et rappel intégrés/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511256",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en acier/ articulation de genou monoaxiale avec verrou réglable/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511257",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en acier/ articulation de genou avec régulateur hydraulique intégré/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511258",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en titane/ articulation de genou avec verrou réglable/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511259",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en titane/ articulation de genou avec frein ajustable/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511260",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en titane/ articulation de genou avec frein d'axe ajustable/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511261",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en titane/ articulation de genou à régulateur hydraulique/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511262",
+          "name": "Prothèse fémorale modulaire/ emboiture en résine/ montage en titane/ articulation de genou monoaxiale à frein avec rappel/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511263",
+          "name": "Prothèse CANADIENNE conventionnelle/ coque en résine/ cuisse en pédilène/ genou libre ou blocable en bois/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511264",
+          "name": "Prothèse CANADIENNE conventionnelle/ coque en résine/ cuisse en pédilène/ genou mollet en matière plastique/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511265",
+          "name": "Prothèse CANADIENNE conventionnelle/ coque en résine/ cuisse en pédilène/ pied articulé/ genou mollet en matière plastique/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511266",
+          "name": "Prothèse CANADIENNE modulaire/ montage en acier/ coque en résine/articulation de genou monoaxiale/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511267",
+          "name": "Prothèse CANADIENNE modulaire/ montage en acier/ coque en résine/articulation de genou monoaxiale/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511268",
+          "name": "Prothèse CANADIENNE modulaire/ montage en titane/ coque en résine/ genou monoaxial en titane/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511269",
+          "name": "Prothèse CANADIENNE modulaire/ montage en titane/ coque en résine/ genou monoaxial en titane/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511270",
+          "name": "Prothèse CANADIENNE modulaire/ montage en titane/ coque en résine/ genou multiaxial en titane/ pied sach/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511271",
+          "name": "Prothèse CANADIENNE modulaire/ montage en titane/ coque en résine/ genou multiaxial en titane/ pied articulé/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511272",
+          "name": "Prothèse fémorale provisoire/ sur pilon/ emboiture réglable/",
+          "category": "lower_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511273",
+          "name": "Changement d'emboiture en résine pour prothèse tibiale/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511274",
+          "name": "Changement d'emboiture en résine pour prothèse GRITTI/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511275",
+          "name": "Changement d'emboiture en bois pour prothèse fémorale/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511276",
+          "name": "Changement d'emboiture en résine pour prothèse fémorale/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511277",
+          "name": "Changement de la coquille en résine pour prothèse CANADIENNE/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511278",
+          "name": "Changement soft socket pour prothèse tibiale/ en matière thermoformable/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511279",
+          "name": "Changement soft socket pour prothèse tibiale/ en cuir et matière thermoformable/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511280",
+          "name": "Changement soft socket pour prothèse GRITTI/ en matière thermoformable/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511281",
+          "name": "Changement bretelle de suspension en cuir pour PTB/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511282",
+          "name": "Changement de cuissard en cuir pour PTB classique/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511283",
+          "name": "Recollage de la partie inférieure pour prothèse tibiale/",
+          "category": "prosthetic_repair",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511284",
+          "name": "Relaminage en résine de la partie inférieure pour prothèse tibiale/",
+          "category": "prosthetic_repair",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511285",
+          "name": "Changement de revêtement en mousse pour prothèse modulaire",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3511286",
+          "name": "Changement de ceinture de suspension pour prothèse fémorale",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        }
+      ],
+      
+      "upper_limb_prosthetics": [
+        {
+          "code": "3512101",
+          "name": "Prothèse d'avant bras/ à commande Myoelectricue/ enfant de 2 à 13 ans/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3512102",
+          "name": "Prothèse de bras pour enfant/ de service/ coude à blocage passif/ main active/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3512103",
+          "name": "Prothèse d'avant bras pour enfant/ passive (esthétique)/emboiture en résine",
+          "category": "upper_limb_prosthetic",
+          "age_group": "child"
+        },
+        {
+          "code": "3512201",
+          "name": "Prothèse pour amputation de doigts/ main et gant esthétiques/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512202",
+          "name": "Prothèse pour désarticulation du poignet/ main passive/ de vie sociale/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512203",
+          "name": "Prothèse pour désarticulation du poignet/ de service/ main active avec bretelle/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512204",
+          "name": "Prothèse pour désarticulation du poignet/ à commande Myoélectrique/ main avec digital système",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512205",
+          "name": "Prothèse pour désarticulation du poignet/ à commande Myoélectrique/ main avec double canal/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512206",
+          "name": "Prothèse pour désarticulation du poignet/ à commande Myoélectrique/ main avec force de préhension/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512207",
+          "name": "Prothèse pour désarticulation du poignet/ à commande Myoélectrique/ main avec DMC système/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512208",
+          "name": "Prothèse d'avant bras/ de vie sociale/ main passive/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512209",
+          "name": "Prothèse d'avant bras/ de vie sociale/ main interne/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512210",
+          "name": "Prothèse d'avant bras de service/ main active et bretelle de traction/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512211",
+          "name": "Prothèse pour désarticulation du coudel/ de vie sociale/ articulation de coude CAO/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512212",
+          "name": "Prothèse pour désarticulation du coudel/ de vie sociale/ articulation externe/ main passive/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512213",
+          "name": "Prothèse pour désarticulation du coudel/ de service/articulation de coude monoaxiale main active/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512218",
+          "name": "Prothèse / de vie sociale/ modulaire/ avec main esthétique/ court moignon/ revêtement en mousse/ pièce détachée modulaire du bras/ adaptateur/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512222",
+          "name": "Prothèse de bras/ de service/ blocage du coudel par traction et aide flexion/ main active/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512223",
+          "name": "Prothèse de bras/ de service/ coude sans arrêt/ main active/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512224",
+          "name": "Prothèse de bras/ de service/ coude blocage passif adulte/ main active/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512230",
+          "name": "Prothèse d'avant bras myoélectrique/ emboture en résine/ main avec double canal/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512231",
+          "name": "Prothèse d'avant bras myoélectrique/ emboture en résine/ main avec force de préhension/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512232",
+          "name": "Prothèse d'avant bras myoélectrique/ emboture en résine/ main avec DMC système/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512234",
+          "name": "Prothèse pour désarticulation de l'épaule/ de vie sociale/ modulaire/ main passive (esthétique/coude non intégré/ articulation de l'épaule avec bague à couler/ revêtement en mousse/",
+          "category": "upper_limb_prosthetic",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512245",
+          "name": "Changement d'emboture pour prothèse d'avant bras conventionnel/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512246",
+          "name": "Changement d'emboture pour prothèse d'avant bras myoélectrique/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512247",
+          "name": "Changement d'emboture pour prothèse de bras (conventionnel et modulaire)",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        },
+        {
+          "code": "3512249",
+          "name": "Application de gant esthétique/",
+          "category": "prosthetic_component",
+          "age_group": "adult"
+        }
+      ]
+    }
+  }
+}

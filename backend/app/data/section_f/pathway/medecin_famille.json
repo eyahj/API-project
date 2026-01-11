@@ -1,0 +1,21 @@
+{
+  "id": "medecin_famille",
+  "code": "MF-01",
+  "name": "Choix du médecin de famille",
+  "category": "pathway",
+  "icon": "👨‍⚕️",
+  "when_to_use": "Pour s'inscrire ou changer de médecin traitant dans la filière privée.",
+  "required_documents": [
+    "Formulaire de choix signé par le médecin choisi",
+    "Copie de la carte de soins",
+    "Ancien carnet de soins (si applicable)"
+  ],
+  "where_to_submit": [
+    "N'importe quel centre CNAM"
+  ],
+  "deadline": "À tout moment (changement possible une fois par an)",
+  "processing_time": "Immédiat ou 48h",
+  "download": {
+    "pdf": "/static/documents/MEDECIN_FAMILLE.pdf"
+  }
+}

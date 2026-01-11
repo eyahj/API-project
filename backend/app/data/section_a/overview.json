@@ -1,0 +1,119 @@
+{
+  "id": "overview",
+  "section": "A",
+  "title": "Présentation de la CNAM",
+  "subtitle": "Comprendre l’assurance maladie en Tunisie",
+  "language": "fr",
+  "version": "1.1",
+  "last_updated": "2026-01-05",
+
+  "introduction": {
+    "question": "Qu’est-ce que la CNAM ?",
+    "content": "La CNAM (Caisse Nationale d’Assurance Maladie) est l’organisme public chargé de la gestion de l’assurance maladie en Tunisie. Elle contribue à la prise en charge des frais de santé des assurés sociaux et de leurs ayants droit, selon des règles et des conditions définies par la réglementation."
+  },
+
+  "who_is_covered": {
+    "question": "Qui peut bénéficier de la couverture CNAM ?",
+    "content": "La couverture CNAM concerne les personnes affiliées aux régimes de sécurité sociale ainsi que leurs ayants droit.",
+    "beneficiaries": [
+      "L’assuré social",
+      "Le conjoint",
+      "Les enfants à charge, selon les conditions prévues par la CNAM"
+    ],
+    "note": "Les conditions d’éligibilité peuvent varier selon la situation familiale et professionnelle."
+  },
+
+  "what_is_covered": {
+    "question": "Quels types de soins sont pris en charge par la CNAM ?",
+    "intro": "La CNAM participe à la prise en charge de plusieurs catégories de soins et de prestations de santé. Les détails et conditions spécifiques sont disponibles dans les sections dédiées de la plateforme.",
+    "categories": [
+      {
+        "id": "consultations",
+        "name": "Consultations médicales",
+        "description": "Consultations auprès des médecins généralistes, spécialistes et autres professionnels de santé.",
+        "link": "/section-c/consultations"
+      },
+      {
+        "id": "medical_acts",
+        "name": "Actes médicaux et paramédicaux",
+        "description": "Actes diagnostiques, thérapeutiques et paramédicaux réalisés par des professionnels de santé.",
+        "link": "/section-c/medical-acts"
+      },
+      {
+        "id": "hospitalisation",
+        "name": "Hospitalisation",
+        "description": "Soins médicaux et chirurgicaux réalisés dans le cadre d’un séjour hospitalier.",
+        "link": "/section-c/hospitalizations"
+      },
+      {
+        "id": "apci",
+        "name": "Affections prises en charge intégralement (APCI)",
+        "description": "Certaines maladies chroniques ou lourdes bénéficiant de modalités de prise en charge spécifiques.",
+        "link": "/section-c/apci"
+      },
+      {
+        "id": "medications_devices",
+        "name": "Médicaments et dispositifs médicaux",
+        "description": "Médicaments et équipements médicaux figurant sur les listes de référence de la CNAM.",
+        "link": "/section-d"
+      }
+    ]
+  },
+
+  "what_is_not_covered": {
+    "question": "Qu’est-ce qui n’est généralement pas pris en charge ?",
+    "intro": "Certains soins ou situations ne relèvent pas de la couverture standard de l’assurance maladie CNAM ou sont gérés par des régimes spécifiques.",
+    "exclusions": [
+      {
+        "id": "atmp",
+        "label": "Accidents du travail et maladies professionnelles",
+        "explanation": "Pris en charge dans le cadre d’un régime spécifique distinct de l’assurance maladie."
+      },
+      {
+        "id": "non_medical",
+        "label": "Soins à visée non médicale ou esthétique",
+        "explanation": "Actes ne présentant pas de justification thérapeutique."
+      },
+      {
+        "id": "alternative_medicine",
+        "label": "Médecines alternatives ou complémentaires",
+        "explanation": "Prise en charge limitée ou soumise à des conditions particulières."
+      },
+      {
+        "id": "comfort_services",
+        "label": "Prestations de confort en milieu hospitalier",
+        "explanation": "Services non médicaux tels que chambre individuelle ou équipements personnels."
+      }
+    ]
+  },
+
+  "how_it_works": {
+    "question": "Comment fonctionne la prise en charge CNAM ?",
+    "steps": [
+      "Vous recevez des soins auprès d’un prestataire conventionné par la CNAM.",
+      "Vous réglez tout ou partie des frais selon votre situation et la filière choisie.",
+      "Vous conservez les documents justificatifs requis.",
+      "La CNAM intervient dans la prise en charge des frais conformément aux règles en vigueur."
+    ],
+    "note": "Les modalités exactes dépendent de la filière de soins (publique, privée ou remboursement) et du type de prestation."
+  },
+
+  "key_concepts": [
+    {
+      "id": "ticket_moderateur",
+      "term": "Ticket modérateur",
+      "definition": "Part des frais de santé restant à la charge de l’assuré après l’intervention de la CNAM."
+    },
+    {
+      "id": "plafond_annuel",
+      "term": "Plafond annuel",
+      "definition": "Limite de remboursement applicable sur une période donnée, principalement dans le cadre de la filière de remboursement."
+    },
+    {
+      "id": "conventionnement",
+      "term": "Prestataire conventionné",
+      "definition": "Professionnel ou établissement de santé ayant conclu une convention avec la CNAM et appliquant des tarifs réglementés.",
+      "link": "/section-e"
+    }
+  ]
+}

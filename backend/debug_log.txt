@@ -1,0 +1,8 @@
+Importing Section E...
+Checking providers path: C:\Users\Eyaa\OneDrive\Desktop\Web-services-project\backend\app\data\section_e\prestataires.json (Exists: True)
+Loaded 15177 providers from JSON.
+Processing provider 0: JAMMALI
+Processing provider 1: GASSAB
+Processing provider 2: SAIDANE
+Section E Providers imported.
+Section E imported.

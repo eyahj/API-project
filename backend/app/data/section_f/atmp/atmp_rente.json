@@ -1,0 +1,19 @@
+{
+  "id": "atmp_rente",
+  "code": "ATMP-REN",
+  "name": "ATMP - Demande de rente",
+  "category": "atmp",
+  "icon": "🪙",
+  "when_to_use": "Document pour ATMP - Demande de rente",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/atmp_demande_rente.pdf"
+  }
+}

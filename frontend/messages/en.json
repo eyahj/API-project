@@ -1,0 +1,37 @@
+{
+  "Index": {
+    "title": "CNAM - Information and Services Portal",
+    "hero_title": "Your health, our digital priority",
+    "hero_subtitle": "Comprehensive platform to understand and manage your CNAM health coverage in Tunisia.",
+    "cta_search": "Search for medication",
+    "cta_providers": "Find a provider"
+  },
+  "Auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "login_button": "Log In",
+    "google_login": "Sign in with Google"
+  },
+  "Nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "Sections": {
+    "a_title": "Understanding CNAM",
+    "a_desc": "Learn all about your coverage, exclusions, and key concepts.",
+    "b_title": "Your Care Pathways",
+    "b_desc": "Analyze and choose the care path (Public / Private / Reimbursement) suited to your needs.",
+    "c_title": "Benefits & Acts",
+    "c_desc": "Consultations, hospitalizations, APCI, and covered medical acts.",
+    "d_title": "Medications & Devices",
+    "d_desc": "Search for the price and reimbursement rate of your medications.",
+    "e_title": "Provider Map",
+    "e_desc": "Find contracted doctors, clinics, and pharmacies near you.",
+    "f_title": "Documents & Procedures",
+    "f_desc": "Download forms and follow administrative guides."
+  }
+}

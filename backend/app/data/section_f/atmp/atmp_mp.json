@@ -1,0 +1,19 @@
+{
+  "id": "atmp_mp",
+  "code": "ATMP-03",
+  "name": "ATMP - Déclaration de maladie professionnelle",
+  "category": "atmp",
+  "icon": "🏭",
+  "when_to_use": "Document pour ATMP - Déclaration de maladie professionnelle",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/atmp_declaration_mp.pdf"
+  }
+}

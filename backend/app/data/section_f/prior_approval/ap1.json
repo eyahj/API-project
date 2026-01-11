@@ -1,0 +1,19 @@
+{
+  "id": "ap1",
+  "code": "AP1",
+  "name": "Demande de prise en charge de soins et explorations soumis à l'accord préalable",
+  "category": "prior_approval",
+  "icon": "🔬",
+  "when_to_use": "Document pour Demande de prise en charge de soins et explorations soumis à l'accord préalable",
+  "required_documents": [
+    "Consult CNAM for details"
+  ],
+  "where_to_submit": [
+    "Centre CNAM"
+  ],
+  "deadline": "N/A",
+  "processing_time": "N/A",
+  "download": {
+    "pdf": "/static/documents/ap1_soins_explorations.pdf"
+  }
+}

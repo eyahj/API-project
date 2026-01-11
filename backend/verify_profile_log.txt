@@ -1,0 +1,18 @@
+
+--- 1. Registering User ---
+Register Status: 201
+
+--- 2. Logging In ---
+Login Status: 200
+
+--- 3. Checking Initial Profile ---
+Initial Plafond: 600
+
+--- 4. Updating Profile (Adding Spouse + 2 kids) ---
+
+--- 5. Checking Updated Plafond ---
+Updated Plafond: 1300
+✅ SUCCESS: Plafond calculation correct!
+
+--- 6. Checking Dashboard ---
+✅ Dashboard OK
